@@ -1,0 +1,128 @@
+---
+name: "zedbiz-notion-knowledge-publishing"
+description: "Publish ZedBiz knowledge into the correct Notion Core Master Database using Core-Master-Databases routing and Page/Research-Templates."
+metadata:
+  short-description: Publish ZedBiz knowledge to Notion
+---
+
+# zedbiz-notion-knowledge-publishing
+
+## Purpose
+Publish ZedBiz knowledge into Notion so Jack and the ZedBiz team can review, filter, use, and act on it.
+
+Use this skill when research, a useful finding, a business summary, a client or prospect note, a tool review, a website review, a video review, a product review, or an SOP needs a human-readable Notion record.
+
+## Official Notion Routing
+Use the official Core-Master-Databases page as the routing index:
+https://app.notion.com/p/38ca3e33d58181dd98e4fb8ab31ce3c3
+
+Use the official Page/Research-Templates page to choose the matching template:
+https://app.notion.com/p/383a3e33d581808cab86f2971570ad3d
+
+## Critical Rule
+"Put it in the correct Core Master Database" means the Notion page's actual parent must be the correct Core Master database data source.
+
+It is not enough to:
+
+- Place the page under a folder such as `ZVMP-Marketing-People`.
+- Add a link to a Core Master Database.
+- Mention the Core Master Database in the page body.
+- Set a property value that looks correct while the page still lives somewhere else.
+
+Always verify the real parent by fetching the page after creation or move. The ancestor path must show the expected Core Master data source or database.
+
+## Publishing Steps
+### Search before creating
+Check Notion for an existing record on the topic.
+
+Use the Core-Master-Databases page to identify the likely target database, then search that database or the relevant Notion workspace area.
+
+If a matching Notion page already exists, update that record instead of creating a duplicate.
+
+Create a new page only when no suitable record exists, the existing record is about a different item, or the research needs a separate standalone record.
+
+### Identify the knowledge type
+Use the closest practical fit, such as Tool, Person, Video, Website, Client, Prospect, Product, Service, Offer, Campaign, Marketing Content, Marketing Idea, Template, Marketing Swipe, Research, External File, SOP, Venture, or Knowledge Note.
+
+### Select the correct Core Master Database
+Use the Core-Master-Databases page. Do not guess from memory if the routing page is available.
+
+For person research, use the Core Master `People` database unless there is a stronger reason to use another Core Master database.
+
+For tools, websites, videos, clients, prospects, products, offers, services, campaigns, templates, SOPs, or swipes, use the matching Core Master database.
+
+### Create, move, or update the Notion record
+If no matching page exists, create the page directly inside the correct Core Master database data source.
+
+If a matching page exists outside the correct Core Master database, move that existing page into the correct Core Master database data source, then update it.
+
+If the page is already in the correct Core Master database, update it in place.
+
+### Select the matching Research Template
+Use Page/Research-Templates. If an exact template is unavailable, use the closest practical template and explain the choice.
+
+### Fill database properties with best effort
+Use the database schema exactly as Notion provides it. Do not invent option values.
+
+Fill `Z-Knowledge`, `Business Area`, and `Knowledge Lane` when those properties exist.
+
+Also fill other obvious fields such as `Status`, `Source Links`, `Confidence`, `Sensitivity`, `Source`, `Purpose`, or next action when available.
+
+If the database does not have the agent's name as a valid option, do not force an invalid value. Keep authorship in the page body/frontmatter and report the missing option.
+
+### Complete the template body
+Prioritize the Decision Brief and Research Header.
+
+The page should explain what was researched, why it matters, what decision it supports, what evidence was checked, what is uncertain, and what action should happen next.
+
+### Link related records
+Link to related wiki files, source pages, client or prospect records, tools, products, offers, campaigns, or SOPs when useful.
+
+## Verification
+Before reporting completion:
+
+### 1. Final Notion Parent
+Fetch the final Notion page.
+
+Confirm and report:
+
+- final ancestor path
+- final parent database or data source name
+- final parent data source ID when available
+- that the title property is populated using the actual title property for that database
+- that `Z-Knowledge`, `Business Area`, and `Knowledge Lane` are filled when those properties exist
+- that the body contains a useful Decision Brief and Research Header or closest matching template sections
+
+If the final fetched parent is a folder page, category page, or non-Core database, the Notion task is not done.
+
+### 2. Wiki Verification, When Wiki Was Also Used
+If the task also created or updated wiki files, do not summarize wiki lint loosely.
+
+Report these checks separately:
+
+- Standard OpenClaw wiki lint: exact `Errors` and `Warnings` counts.
+- Per-file wiki warnings: list warnings for changed files, including open-question warnings.
+- ZedBiz custom frontmatter lint: exact report result and whether changed files appear.
+
+If the custom lint wrapper is missing inside the container, do not manual-pass it. Say host-side custom lint is required, or run it from the host if a host execution path is available.
+
+A manual frontmatter field check may be included only as a fallback observation, not as a replacement for the required custom lint result.
+
+### 3. Memory Note Verification
+If claiming a memory note was saved, include the exact memory path and, when available, the line or section name.
+
+## Completion Report
+Report:
+
+- Notion search performed and whether an existing record was found.
+- Core Master Database used.
+- Final fetched parent database or data source and ancestor path.
+- Template used or closest template chosen.
+- Direct Notion page link.
+- Properties filled.
+- Any invalid or unavailable property values.
+- Standard wiki lint exact counts if wiki was used.
+- Per-file warnings for changed wiki files if wiki was used.
+- ZedBiz custom frontmatter lint exact result if wiki was used, or a clear note that host-side custom lint is required.
+- Exact memory path if a daily memory note is claimed.
+- Any unclear routing choices or follow-up review needed.

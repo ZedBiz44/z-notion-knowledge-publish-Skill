@@ -1,0 +1,7 @@
+interface:
+  display_name: "ZedBiz Notion Publishing"
+  short_description: "Publish ZedBiz knowledge to Notion"
+  default_prompt: "Use $zedbiz-notion-knowledge-publishing to publish this ZedBiz knowledge into Notion."
+
+policy:
+  allow_implicit_invocation: true
