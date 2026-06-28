@@ -26,6 +26,7 @@ Keep live Notion as the source of truth for current database schemas, data-sourc
 - `references/core-operating-fields.md` - read when filling shared properties or deciding what belongs in properties versus the page body.
 - `references/z-knowledge-folder-map.md` - read when choosing Z-Knowledge area codes, Business Area context, or folder-style routing.
 - `references/research-template-rules.md` - read when drafting or evaluating the research page body, template depth, source rules, or done criteria.
+- `references/z-connections-linking-rules.md` - read when creating, updating, or deciding whether to skip cross-record links between Core Master Database pages.
 
 ## Critical Rule
 "Put it in the correct Core Master Database" means the Notion page's actual parent must be the correct Core Master database data source.
@@ -86,6 +87,8 @@ The page should explain what was researched, why it matters, what decision it su
 ### Link related records
 Link to related wiki files, source pages, client or prospect records, tools, products, offers, campaigns, or SOPs when useful.
 
+For contextual cross-record links, read `references/z-connections-linking-rules.md` and use the live `Z-Connections` database. Use Direct Relations only for stable operational backbone relationships that need filtering, dashboards, or rollups.
+
 ## Verification
 Before reporting completion:
 
@@ -128,6 +131,7 @@ Report:
 - Template used or closest template chosen.
 - Direct Notion page link.
 - Properties filled.
+- Z-Connections created or updated, when relevant, including status and evidence confidence.
 - Any invalid or unavailable property values.
 - Standard wiki lint exact counts if wiki was used.
 - Per-file warnings for changed wiki files if wiki was used.
