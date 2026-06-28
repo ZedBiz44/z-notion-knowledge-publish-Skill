@@ -19,6 +19,14 @@ https://app.notion.com/p/38ca3e33d58181dd98e4fb8ab31ce3c3
 Use the official Page/Research-Templates page to choose the matching template:
 https://app.notion.com/p/383a3e33d581808cab86f2971570ad3d
 
+## Reference Navigation
+Keep live Notion as the source of truth for current database schemas, data-source IDs, template pages, and property options. Use these bundled references only as quick decision support:
+
+- `references/core-master-database-routing.md` - read when deciding which Core Master Database should own a record.
+- `references/core-operating-fields.md` - read when filling shared properties or deciding what belongs in properties versus the page body.
+- `references/z-knowledge-folder-map.md` - read when choosing Z-Knowledge area codes, Business Area context, or folder-style routing.
+- `references/research-template-rules.md` - read when drafting or evaluating the research page body, template depth, source rules, or done criteria.
+
 ## Critical Rule
 "Put it in the correct Core Master Database" means the Notion page's actual parent must be the correct Core Master database data source.
 
