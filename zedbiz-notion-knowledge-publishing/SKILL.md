@@ -40,6 +40,23 @@ It is not enough to:
 
 Always verify the real parent by fetching the page after creation or move. The ancestor path must show the expected Core Master data source or database.
 
+## Core Master Memory Wiki Mirror Rule
+Every Notion Core Master Database record must have a corresponding Memory Wiki entry for agent retrieval.
+
+When creating or updating a Core Master record, also create or update the matching wiki page in the same run:
+
+- People: create or update a Memory Wiki `entities/` page for each person.
+- Companies, clients, prospects, tools, platforms, products, services, offers, and projects: create or update a Memory Wiki `entities/` page.
+- Ideas, frameworks, strategies, methods, templates, SOP patterns, and reusable concepts: create or update a Memory Wiki `concepts/` page.
+- Research summaries, reviews, recommendations, comparisons, and decision briefs: create or update a Memory Wiki `syntheses/` page.
+- Raw evidence or source notes: create or update a Memory Wiki `sources/` page.
+
+For Notion People records, the Memory Wiki entity page is mandatory. Use `wiki/entities/<person-slug>.md` unless the active wiki instructions require a people subfolder.
+
+Do not mark Notion publishing complete until each Core Master page has a paired Memory Wiki file listed in the completion report. If many Core Master records are being created, process them as pairs: Notion record plus wiki mirror, then the next record.
+
+If a wiki mutation tool cannot create the required page type, manually create the Markdown file with proper frontmatter. If the wiki cannot be written at all, stop before bulk-creating Core Master records and ask Jack whether to proceed with a Notion-only partial.
+
 ## Publishing Steps
 ### Use small-bite publishing by default
 For a new broad research topic or first assignment, create or update the one best Notion record first.
@@ -73,6 +90,8 @@ If no matching page exists, create the page directly inside the correct Core Mas
 If a matching page exists outside the correct Core Master database, move that existing page into the correct Core Master database data source, then update it.
 
 If the page is already in the correct Core Master database, update it in place.
+
+After each Core Master create, move, or update, create or update the paired Memory Wiki artifact before moving on to the next Core Master record.
 
 ### Select the matching Research Template
 Use Page/Research-Templates. If an exact template is unavailable, use the closest practical template and explain the choice.
@@ -114,7 +133,7 @@ Confirm and report:
 If the final fetched parent is a folder page, category page, or non-Core database, the Notion task is not done.
 
 ### 2. Wiki Verification, When Wiki Was Also Used
-If the task also created or updated wiki files, do not summarize wiki lint loosely.
+If a Core Master Database page was created or updated, wiki verification is required because the Memory Wiki mirror is mandatory. Do not summarize wiki lint loosely.
 
 Report these checks separately:
 
@@ -137,6 +156,7 @@ Report:
 - Final fetched parent database or data source and ancestor path.
 - Template used or closest template chosen.
 - Direct Notion page link.
+- Paired Memory Wiki file for each Core Master page created or updated.
 - Properties filled.
 - Z-Connections created or updated, when relevant, including status and evidence confidence.
 - Any invalid or unavailable property values.
