@@ -41,6 +41,13 @@ It is not enough to:
 Always verify the real parent by fetching the page after creation or move. The ancestor path must show the expected Core Master data source or database.
 
 ## Publishing Steps
+### Use small-bite publishing by default
+For a new broad research topic or first assignment, create or update the one best Notion record first.
+
+Do not create a broad Core Master record set, multiple database pages, or a Z-Connections network unless Jack explicitly asks for full staged publishing or tells the agent to continue after the first bite.
+
+Use Z-Connections only for evidence-backed links that are useful now. Leave speculative relationships as follow-up recommendations.
+
 ### Search before creating
 Check Notion for an existing record on the topic.
 
