@@ -96,10 +96,14 @@ After each Core Master create, move, or update, create or update the paired Memo
 ### Select the matching Research Template
 Use Page/Research-Templates. If an exact template is unavailable, use the closest practical template and explain the choice.
 
-### Fill database properties with best effort
+### Fill required database properties
 Use the database schema exactly as Notion provides it. Do not invent option values.
 
-Fill `Z-Knowledge`, `Business Area`, and `Knowledge Lane` when those properties exist.
+For every Core Master Database page created or updated, `Z-Knowledge` is mandatory when that property exists. Select the best matching Z-Knowledge value from the live database options, using `references/z-knowledge-folder-map.md` and the record's primary business purpose.
+
+Do not leave `Z-Knowledge` blank on a Core Master row. If no existing option fits, stop before finalizing the record and report the missing option/value needed for Jack's review.
+
+Fill `Business Area` and `Knowledge Lane` when those properties exist and the evidence supports a clear choice.
 
 Also fill other obvious fields such as `Status`, `Source Links`, `Confidence`, `Sensitivity`, `Source`, `Purpose`, or next action when available.
 
@@ -127,10 +131,13 @@ Confirm and report:
 - final parent database or data source name
 - final parent data source ID when available
 - that the title property is populated using the actual title property for that database
-- that `Z-Knowledge`, `Business Area`, and `Knowledge Lane` are filled when those properties exist
+- that `Z-Knowledge` is filled when that property exists
+- that `Business Area` and `Knowledge Lane` are filled when those properties exist and the evidence supports a clear choice
 - that the body contains a useful Decision Brief and Research Header or closest matching template sections
 
 If the final fetched parent is a folder page, category page, or non-Core database, the Notion task is not done.
+
+If `Z-Knowledge` exists and is blank, the Core Master Database task is not done.
 
 ### 2. Wiki Verification, When Wiki Was Also Used
 If a Core Master Database page was created or updated, wiki verification is required because the Memory Wiki mirror is mandatory. Do not summarize wiki lint loosely.
