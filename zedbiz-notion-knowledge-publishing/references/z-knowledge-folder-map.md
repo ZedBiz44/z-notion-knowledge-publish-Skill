@@ -1,6 +1,6 @@
 # Z-Knowledge Folder Map
 
-Use this reference when choosing Z-Knowledge codes, business-area context, or folder-style routing for ZedBiz Notion records.
+Use this reference when choosing Z-Knowledge codes or understanding folder-style context for ZedBiz Notion records.
 
 Live source of truth:
 - Notion-Z-Knowledge-Folder-Structure: https://app.notion.com/p/386a3e33d58180ea96fbc50b60102fe2
@@ -55,6 +55,6 @@ Use the folder map for context. It does not replace the Core Master Database par
 - Use the Z-code to fill the required Z-Knowledge field on every Core Master Database row.
 - Choose the primary business purpose when more than one Z-Knowledge value could apply.
 - Do not finish a Core Master Database create/update with Z-Knowledge blank. If no existing live option fits, stop and report the needed option/value for Jack's review.
-- Use the Z-code to help fill Business Area fields.
+- Choose Business-Area from the live Business-Area database using the business-topic rules in `core-operating-fields.md`; do not rely on the Z-code alone.
 - Do not create a page under a folder page when it belongs in a Core Master Database.
 - When a record spans multiple areas, choose the primary business purpose first and add secondary tags or related links only when supported.

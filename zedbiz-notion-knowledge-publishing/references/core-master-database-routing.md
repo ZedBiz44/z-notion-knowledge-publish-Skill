@@ -12,6 +12,7 @@ Always fetch the live Core-Master-Databases page before writing, because it cont
 
 - Z-Knowledge-Core: top-level ZedBiz knowledge areas and folder codes.
 - Business Areas: master taxonomy, business folder structure, ownership, review cycles, and Drive-folder context.
+- Knowledge-Use: controlled ZedBiz action-use taxonomy that answers what ZedBiz will do with the information, such as Resource, Idea, Affiliate, Partnership, Info-Marketing, Lead-Source, Personal-Learning, Content-Creation, Tool-Integration, Competitive-Intel, Client-Success, or Case-Study.
 - Knowledge Library: durable business knowledge, strategy notes, SOP-like reference material, frameworks, decisions, lessons learned, and summaries.
 - Ventures: active business projects, campaigns, rollouts, venture ideas, strategic initiatives, and new business directions.
 - People: creators, experts, partners, influencers, vendors, media contacts, competitors as individuals, and other relationship-based records.
