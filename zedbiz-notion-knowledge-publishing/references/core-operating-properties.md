@@ -13,7 +13,7 @@ Always fetch the live target data source before writing. Use the exact property 
 - Z-Knowledge: required Core Master routing value. Use the live database options and choose the best matching folder code or knowledge area such as Z1AM, Z1ZC, ZMMS, ZVIM, ZVTR, or ZZZR.
 - Creator: current creator such as Cody, Jack, Manus, Amanda, Victor, VA, or External, only if the option/relation exists.
 - Business-Area: practical business context from the Business-Area database. Use Marketing as the default only when no specific area fits. If a specific area fits, remove Marketing and choose up to two values. See "Business-Area values" below.
-- Knowledge-Use: ZedBiz action-use property from the Knowledge-Use database. It answers, "What will we do with this information?" Use Resource as the default only when no specific use fits. If a specific use fits, remove Resource and choose up to two values. See "Knowledge-Use values" below.
+- Knowledge-Use: ZedBiz action-use property from the Knowledge-Use database. It answers, "What will we do with this information?" Choose up to two specific values from the live Knowledge-Use database. See "Knowledge-Use values" below.
 - Purpose: one plain-language sentence describing what the record is and why it exists.
 - Status: use an existing option such as Not Started, Draft, Active, Reference, In Progress, Blocked, Done, Parked, Needs Review, or Archived.
 - Source: origin such as Notion, Google Drive, Evernote, Zoho WorkDrive, Asana, Email, Web, Transcript, or Agent-Generated.
@@ -52,24 +52,23 @@ If a required relation or select option is missing from live Notion, do not inve
 
 Knowledge-Use is very specific to ZedBiz needs. It answers: "What will we do with this information?"
 
-Use Resource as the default if nothing else fits. If any specific value fits, remove Resource and choose up to two values:
+Choose up to two values:
 
-- Resource: default general reference if nothing else fits.
 - Idea: new and interesting.
 - Affiliate: promote and generate revenue.
 - Partnership: do a project together.
 - Info-Marketing: create a digital product about it.
 - Non-Profit: assist them in some way.
-- Testing: can assist in tests and trials.
-- Review: good source for reviewing ZedBiz products.
+- Testing: can assist in test and trials.
+- Review: good source for reviewing my products.
 - Referral: good source for getting referrals.
 - Community: connected to a group of people.
 - Lead-Source: can find new prospects with this.
-- Personal-Learning: valuable for Jack and/or the ZedBiz team to learn.
+- Personal-Learning: content that is valuable to learn for me and/or my team.
 - Content-Creation: use as source material for new content.
 - Vendor-Supplier: relevant for property, equipment, or business tools sourcing.
 - SOP-Process: can be copied and improved.
-- Tool-Integration: a tool or integration ZedBiz can potentially use.
+- Tool-Integration: that ZedBiz can potentially use.
 - Competitive-Intel: research related directly to ZedBiz.
 - Client-Success: directly helps improve results for existing clients.
 - Case-Study: could become proof, story, or example.

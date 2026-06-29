@@ -94,7 +94,7 @@ If an exact template is unavailable, use the closest practical template and expl
 ### Identify Knowledge-Use, Business-Area, and Z-Knowledge
 Read `references/core-operating-properties.md` and follow its property instructions exactly.
 
-Choose `Knowledge-Use` to answer what ZedBiz will do with the information. Use Resource only when no specific use fits; otherwise remove Resource and choose up to two values.
+Choose `Knowledge-Use` to answer what ZedBiz will do with the information. Choose up to two specific values from the live Knowledge-Use database.
 
 Choose `Business-Area` from the Business-Area database. Use Marketing only when no specific area fits; otherwise remove Marketing and choose up to two values.
 
