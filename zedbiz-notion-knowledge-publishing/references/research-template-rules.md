@@ -39,7 +39,7 @@ Use this order when the page type allows it:
 - Optional Deep Dive Sections
 - Notes
 
-Keep section names consistent. Adjust fields inside sections to fit the page type.
+Keep section names consistent. Adjust properties inside sections to fit the page type.
 
 ## Research Depth
 
@@ -61,7 +61,7 @@ Make the Decision Brief short enough to understand in less than one minute. Incl
 
 ## Research Header
 
-Use these fields when useful:
+Use these properties when useful:
 
 - Research depth: Quick Scan / Standard Review / Deep Diligence
 - Research status: Draft / Needs Verification / Review / Complete / Watchlist
@@ -91,7 +91,7 @@ Use these fields when useful:
 - Keep reusable templates evergreen.
 - Use placeholders instead of dated examples.
 - Put current facts, screenshots, and dated findings in completed research pages, not reusable templates.
-- Require Reviewed on, Checked on, Evidence confidence, and Review date fields when the information can age.
+- Require Reviewed on, Checked on, Evidence confidence, and Review date properties when the information can age.
 - Use ZedBiz, Jack, client, or campaign wording instead of locking the template to one temporary project.
 - Keep examples linked separately instead of embedding time-sensitive data in templates.
 

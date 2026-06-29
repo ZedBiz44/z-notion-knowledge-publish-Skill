@@ -1,6 +1,6 @@
 ---
 name: "zedbiz-notion-knowledge-publishing"
-description: "Publish assigned key ZedBiz knowledge into the Z-Knowledge Teamspace in Notion using the correct Core Master Database, matching Page/Research Template, Z-Knowledge key, Business-Area value, and Knowledge-Use/Knowledge-Lane value so humans can review, filter, use, and act on it."
+description: "Publish assigned key ZedBiz knowledge into the Z-Knowledge Teamspace in Notion using the correct Core Master Database, matching Page/Research Template, Z-Knowledge key, Business-Area value, and Knowledge-Use value so humans can review, filter, use, and act on it. Use this skill whenever a request mentions Z-Knowledge, zKnowledge, zedknowledge, or publishing knowledge into the ZedBiz Notion knowledge system."
 metadata:
   short-description: Publish ZedBiz knowledge to Notion
 ---
@@ -11,6 +11,8 @@ metadata:
 Publish assigned key ZedBiz knowledge into the Z-Knowledge Teamspace in Notion in an organized fashion so it can be referenced and displayed in the Z-Knowledge main folder/page system.
 
 AI agents use this skill to publish assigned key knowledge into Notion for human retrieval. The goal is for Jack and the ZedBiz team to review, filter, use, and act on the information.
+
+Any time a request mentions Z-Knowledge, zKnowledge, zedknowledge, or publishing knowledge into the ZedBiz Notion knowledge system, use this process.
 
 Use this skill when research, a useful finding, a business summary, a client or prospect note, a tool review, a website review, a video review, a product review, or an SOP needs a human-readable Notion record.
 
@@ -25,7 +27,7 @@ https://app.notion.com/p/383a3e33d581808cab86f2971570ad3d
 Keep live Notion as the source of truth for current database schemas, data-source IDs, template pages, and property options. Use these bundled references only as quick decision support:
 
 - `references/core-master-database-routing.md` - read when deciding which Core Master Database should own a record.
-- `references/core-operating-fields.md` - read when filling shared properties or deciding what belongs in properties versus the page body.
+- `references/core-operating-properties.md` - read when filling shared properties or deciding what belongs in properties versus the page body.
 - `references/z-knowledge-folder-map.md` - read when choosing Z-Knowledge area codes or understanding folder-style context.
 - `references/research-template-rules.md` - read when drafting or evaluating the research page body, template depth, source rules, or done criteria.
 - `references/z-connections-linking-rules.md` - read when creating, updating, or deciding whether to skip cross-record links between Core Master Database pages.
@@ -63,7 +65,25 @@ Do not create a broad Core Master record set, multiple database pages, or a Z-Co
 
 Use Z-Connections only for evidence-backed links that are useful now. Leave speculative relationships as follow-up recommendations.
 
-### Select the Core Master Database and matching Research Template first
+### Search before creating
+Check Notion for an existing record on the topic.
+
+Search broadly enough to find an existing Core Master record, related page, or prior draft before creating anything new.
+
+If a matching Notion page already exists, update that record instead of creating a duplicate.
+
+Create a new page only when no suitable record exists, the existing record is about a different item, or the research needs a separate standalone record.
+
+### Create, move, or update the Notion record
+Decide the record action after search:
+
+- Create a new page only when no suitable record exists.
+- Move an existing page when the right record exists outside the correct Core Master Database.
+- Update the existing page in place when it already lives in the correct Core Master Database.
+
+Do not execute the write yet. First select the correct Core Master Database, matching Research Template, Knowledge-Use, Business-Area, Z-Knowledge, and required properties below.
+
+### Select the Core Master Database and matching Research Template
 Use the Core-Master-Databases page to select the correct database. Do not guess from memory if the routing page is available.
 
 Use the Page/Research-Templates page at the same time and select the matching template for the chosen database and record type:
@@ -71,30 +91,14 @@ https://app.notion.com/p/383a3e33d581808cab86f2971570ad3d
 
 If an exact template is unavailable, use the closest practical template and explain the choice.
 
-### Search before creating
-Check Notion for an existing record on the topic.
+### Identify Knowledge-Use, Business-Area, and Z-Knowledge
+Read `references/core-operating-properties.md` and follow its property instructions exactly.
 
-Search inside the selected Core Master Database or the relevant Notion workspace area.
+Choose `Knowledge-Use` to answer what ZedBiz will do with the information. Use Resource only when no specific use fits; otherwise remove Resource and choose up to two values.
 
-If a matching Notion page already exists, update that record instead of creating a duplicate.
+Choose `Business-Area` from the Business-Area database. Use Marketing only when no specific area fits; otherwise remove Marketing and choose up to two values.
 
-Create a new page only when no suitable record exists, the existing record is about a different item, or the research needs a separate standalone record.
-
-### Identify Knowledge Type, Business-Area, and Z-Knowledge
-Use the closest practical fit, such as Tool, Person, Video, Website, Client, Prospect, Product, Service, Offer, Campaign, Marketing Content, Marketing Idea, Template, Marketing Swipe, Research, External File, SOP, Venture, or Knowledge Note.
-
-Choose the Business-Area value from the live Business-Area database. Use Marketing as the default only when no more specific area fits. If a specific area fits, remove Marketing and choose up to two values.
-
-Choose the Z-Knowledge key from the live options. Prefer one Z-Knowledge key. Choose up to three only when the record genuinely spans multiple knowledge homes.
-
-### Create, move, or update the Notion record
-If no matching page exists, create the page directly inside the correct Core Master database data source.
-
-If a matching page exists outside the correct Core Master database, move that existing page into the correct Core Master database data source, then update it.
-
-If the page is already in the correct Core Master database, update it in place.
-
-After each Core Master create, move, or update, create or update the paired Memory Wiki artifact before moving on to the next Core Master record.
+Choose the `Z-Knowledge` key from the live options. Prefer one Z-Knowledge key. Choose up to three only when the record genuinely spans multiple knowledge homes.
 
 ### Fill required database properties
 Use the database schema exactly as Notion provides it. Do not invent option values.
@@ -103,8 +107,8 @@ These properties are strictly required whenever they exist on the target databas
 
 - `Z-Knowledge`
 - `Creator`
-- `Business-Area` or `Business Area`
-- `Knowledge-Lane`, `Knowledge Lane`, or `Knowledge-Use`
+- `Business-Area`
+- `Knowledge-Use`
 - `Purpose`
 - `Source`
 - `Status`
@@ -117,11 +121,20 @@ For every Core Master Database page created or updated, `Z-Knowledge` is mandato
 
 Do not leave `Z-Knowledge` blank on a Core Master row. If no existing option fits, stop before finalizing the record and report the missing option/value needed for Jack's review.
 
-Treat `Knowledge-Lane` or `Knowledge Lane` as the Knowledge-Use / Relationship field when that is the live property name. It answers: "What will we do with this information?" Use Resource as the default only when no specific use fits. If a specific use fits, remove Resource and choose up to two values.
+Fill `Knowledge-Use` using the instructions in `references/core-operating-properties.md`.
 
-Also fill other obvious fields such as `Source Links`, next action, owner, review date, or related links when available.
+Also fill other obvious properties such as `Source Links`, next action, owner, review date, or related links when available.
 
 If the database does not have the agent's name as a valid option, do not force an invalid value. Keep authorship in the page body/frontmatter and report the missing option.
+
+### Execute the Notion write
+If no matching page exists, create the page directly inside the correct Core Master database data source.
+
+If a matching page exists outside the correct Core Master database, move that existing page into the correct Core Master database data source, then update it.
+
+If the page is already in the correct Core Master database, update it in place.
+
+After each Core Master create, move, or update, create or update the paired Memory Wiki artifact before moving on to the next Core Master record.
 
 ### Complete the template body
 Prioritize the Decision Brief and Research Header.
@@ -146,7 +159,8 @@ Confirm and report:
 - final parent data source ID when available
 - that the title property is populated using the actual title property for that database
 - that `Z-Knowledge` is filled when that property exists
-- that `Business-Area`/`Business Area` and `Knowledge-Lane`/`Knowledge-Use` are filled when those properties exist
+- that `Business-Area` and `Knowledge-Use` are filled when those properties exist
+- that all required properties are filled in
 - that the body contains a useful Decision Brief and Research Header or closest matching template sections
 
 If the final fetched parent is a folder page, category page, or non-Core database, the Notion task is not done.
@@ -163,10 +177,11 @@ Report these checks separately:
 - Standard OpenClaw wiki lint: exact `Errors` and `Warnings` counts.
 - Per-file wiki warnings: list warnings for changed files, including open-question warnings.
 - ZedBiz custom frontmatter lint: exact report result and whether changed files appear.
+- Z-Knowledge transfer: confirm the Notion `Z-Knowledge` property was transferred properly to the wiki `zKnowledge` frontmatter property.
 
 If the custom lint wrapper is missing inside the container, do not manual-pass it. Say host-side custom lint is required, or run it from the host if a host execution path is available.
 
-A manual frontmatter field check may be included only as a fallback observation, not as a replacement for the required custom lint result.
+A manual frontmatter property check may be included only as a fallback observation, not as a replacement for the required custom lint result.
 
 ### 3. Memory Note Verification
 If claiming a memory note was saved, include the exact memory path and, when available, the line or section name.

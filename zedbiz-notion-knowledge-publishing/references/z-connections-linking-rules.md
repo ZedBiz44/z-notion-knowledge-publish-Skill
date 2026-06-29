@@ -9,7 +9,7 @@ Live database:
 - Page: https://app.notion.com/p/c3d932bbd6fa49e898d7b771f77dcd9c
 - Data source: `collection://3436501a-7bd4-4b74-8b6c-8dc490038865`
 
-Use this reference when a Notion publishing task needs to connect a new or updated record to related people, clients, prospects, videos, tools, offers, products, services, campaigns, marketing content, websites, research, files, templates, SOPs, ventures, business areas, or knowledge-library records.
+Use this reference when a Notion publishing task needs to connect a new or updated record to related people, clients, prospects, videos, tools, offers, products, services, campaigns, marketing content, websites, research, files, templates, SOPs, ventures, Business-Area records, or knowledge-library records.
 
 ## Direct Relations Versus Z-Connections
 Use Direct Relations for stable operational backbone links that need filtering, dashboards, rollups, or repeatable workflow behavior.
@@ -55,8 +55,8 @@ Before creating a new Z-Connection:
 - Update the existing connection if it already captures the relationship.
 - Create a new row only when the context is genuinely different.
 
-## Required Fields
-When creating a Z-Connection, fill these fields whenever the schema allows:
+## Required Properties
+When creating a Z-Connection, fill these properties whenever the schema allows:
 - `Name`
 - `Connection Type`
 - `Connection Strength`
@@ -68,9 +68,9 @@ When creating a Z-Connection, fill these fields whenever the schema allows:
 - `Created Method`
 - `Created By`
 - `Created Date`
-- At least two `Ref: ...` relation fields, unless the connection is intentionally a one-record review note.
+- At least two `Ref: ...` relation properties, unless the connection is intentionally a one-record review note.
 
-## Field Rules
+## Property Rules
 Use `Connection Strength` values this way:
 - `Primary` - the connection is central to understanding the record.
 - `Supporting` - the connection is useful but not the main point.
@@ -116,7 +116,7 @@ Examples:
 ## Verification
 After creating or updating a Z-Connection:
 - Fetch the Z-Connection page or query the `Z-Connections` data source.
-- Confirm the title, status, evidence confidence, context, source, and relation fields are populated.
+- Confirm the title, status, evidence confidence, context, source, and relation properties are populated.
 - Report the Z-Connection page URL when it was created or materially updated.
 
-If the Notion connector cannot set a relation field, report the exact blocked property and keep the page URL in `Source URL` or `Context / Notes` as a temporary fallback.
+If the Notion connector cannot set a relation property, report the exact blocked property and keep the page URL in `Source URL` or `Context / Notes` as a temporary fallback.
