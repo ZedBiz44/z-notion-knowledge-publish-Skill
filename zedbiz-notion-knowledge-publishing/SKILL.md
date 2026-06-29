@@ -1,6 +1,6 @@
 ---
 name: "zedbiz-notion-knowledge-publishing"
-description: "Publish ZedBiz knowledge into the correct Notion Core Master Database using Core-Master-Databases routing and Page/Research-Templates."
+description: "Publish assigned key knowledge into the correct Notion Core Master Database using Core-Master-Databases routing and Page/Research-Templates."
 metadata:
   short-description: Publish ZedBiz knowledge to Notion
 ---
@@ -8,7 +8,7 @@ metadata:
 # zedbiz-notion-knowledge-publishing
 
 ## Purpose
-Publish ZedBiz knowledge into Notion so Jack and the ZedBiz team can review, filter, use, and act on it.
+Publish assigned key knowledge into Notion for human retrieval so humans can review, filter, use, and act on it.
 
 Use this skill when research, a useful finding, a business summary, a client or prospect note, a tool review, a website review, a video review, a product review, or an SOP needs a human-readable Notion record.
 
