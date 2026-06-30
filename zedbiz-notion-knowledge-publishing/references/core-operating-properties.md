@@ -1,6 +1,6 @@
 # Core Operating Properties
 
-Use this reference when filling shared Notion database properties for ZedBiz Core Master Database records.
+Use this reference when filling shared Notion database properties for ZedBiz Core Content Database records.
 
 Live source of truth:
 - Core-Master-Databases: https://app.notion.com/p/38ca3e33d58181dd98e4fb8ab31ce3c3
@@ -10,8 +10,8 @@ Always fetch the live target data source before writing. Use the exact property 
 
 ## Shared Database Properties
 
-- Z-Knowledge: required Core Master routing value. Use the live database options and choose the best matching folder code or knowledge area such as Z1AM, Z1ZC, ZMMS, ZVIM, ZVTR, or ZZZR.
-- Creator: current creator such as Cody, Jack, Manus, Amanda, Victor, VA, or External, only if the option/relation exists.
+- Z-Knowledge: required routing value from the Z-Knowledge-Core master database. Use the live database options and choose the best matching folder code or knowledge area such as Z1AM, Z1ZC, ZMMS, ZVIM, ZVTR, or ZZZR.
+- Creator: required linked relation to Agent Registry. Select exactly one creator when the Notion relation is configured with a one-page limit. Do not type creator names into free-text fields.
 - Business-Area: practical business context from the Business-Area database. Use Marketing as the default only when no specific area fits. If a specific area fits, remove Marketing and choose up to two values. See "Business-Area values" below.
 - Knowledge-Use: ZedBiz action-use property from the Knowledge-Use database. It answers, "What will we do with this information?" Choose up to two specific values from the live Knowledge-Use database. See "Knowledge-Use values" below.
 - Purpose: one plain-language sentence describing what the record is and why it exists.
@@ -32,7 +32,7 @@ Always fetch the live target data source before writing. Use the exact property 
 
 ## Required Shared Properties
 
-These properties are strictly required whenever they exist on the target Core Master Database:
+These properties are strictly required whenever they exist on the target Core Content Database:
 
 - Z-Knowledge
 - Creator
@@ -46,7 +46,7 @@ These properties are strictly required whenever they exist on the target Core Ma
 
 Use Internal as the default Sensitivity unless Public, Client Confidential, Sensitive, or Do Not Share is clearly required.
 
-If a required relation or select option is missing from live Notion, do not invent it. Stop before finalizing the row and report the missing value needed for Jack's review.
+If a required relation or select option is missing from live Notion, do not invent it. Stop before finalizing the row and report the missing value needed for Jack's review. Do not add new rows to Core Master Databases unless Jack explicitly approved a master-taxonomy change.
 
 ## Knowledge-Use Values
 
@@ -98,9 +98,9 @@ Business-Area is a multi-select from the Business-Area database. Use Marketing a
 
 - Put routing, filtering, ownership, review, and status metadata in properties.
 - Put the actual research, reasoning, evidence, and decision narrative in the page body.
-- Do not invent property names, option values, relation targets, or database IDs.
+- Do not invent property names, option values, relation targets, database IDs, or Core Master rows.
 - Leave unsupported properties blank and mention the gap in the completion report.
-- Never leave `Z-Knowledge` blank on a Core Master Database row when that property exists. If no existing value fits, stop before finalizing and report the missing option/value needed for Jack's review.
+- Never leave `Z-Knowledge` blank on a Core Content Database row when that property exists. If no existing value fits, stop before finalizing and report the missing option/value needed for Jack's review.
 - Fill Business-Area and Knowledge-Use when those properties exist. Use the defaults only when no specific value fits.
 - Use relations when the page naturally connects to other core records, such as clients, offers, campaigns, tools, SOPs, websites, videos, or research.
 - Avoid property bloat. If a property will rarely be filtered, sorted, grouped, assigned, or reviewed, keep it in the page body.

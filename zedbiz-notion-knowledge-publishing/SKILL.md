@@ -1,6 +1,6 @@
 ---
 name: "zedbiz-notion-knowledge-publishing"
-description: "Publish assigned key ZedBiz knowledge into the Z-Knowledge Teamspace in Notion using the correct Core Master Database, matching Page/Research Template, Z-Knowledge key, Business-Area value, and Knowledge-Use value so humans can review, filter, use, and act on it. Use this skill whenever a request mentions Z-Knowledge, zKnowledge, zedknowledge, or publishing knowledge into the ZedBiz Notion knowledge system."
+description: "Publish assigned key ZedBiz knowledge into the Z-Knowledge Teamspace in Notion using the correct Core Content Database, matching Page/Research Template, Z-Knowledge key, Business-Area value, and Knowledge-Use value so humans can review, filter, use, and act on it. Use this skill whenever a request mentions Z-Knowledge, zKnowledge, zedknowledge, or publishing knowledge into the ZedBiz Notion knowledge system."
 metadata:
   short-description: Publish ZedBiz knowledge to Notion
 ---
@@ -26,24 +26,26 @@ https://app.notion.com/p/383a3e33d581808cab86f2971570ad3d
 ## Reference Navigation
 Keep live Notion as the source of truth for current database schemas, data-source IDs, template pages, and property options. Use these bundled references only as quick decision support:
 
-- `references/core-master-database-routing.md` - read when deciding which Core Master Database should own a record.
+- `references/core-master-database-routing.md` - read when deciding which Core Content Database should own a record and which Core Master Database values should be used as relations.
 - `references/core-operating-properties.md` - read when filling shared properties or deciding what belongs in properties versus the page body.
 - `references/z-knowledge-folder-map.md` - read when choosing Z-Knowledge area codes or understanding folder-style context.
 - `references/research-template-rules.md` - read when drafting or evaluating the research page body, template depth, source rules, or done criteria.
-- `references/z-connections-linking-rules.md` - read when creating, updating, or deciding whether to skip cross-record links between Core Master Database pages.
+- `references/z-connections-linking-rules.md` - read when creating, updating, or deciding whether to skip cross-record links between Core Content Database pages.
 
 ## Critical Rule
-Create, move, or update the Notion record inside the correct Core Master Database data source.
+Create, move, or update working Notion records inside the correct Core Content Database data source.
+
+Core Master Databases are controlled lookup/reference databases used for relational fields in the Core Content Databases. Do not add, rename, archive, delete, or otherwise change Core Master Database rows unless Jack explicitly asked for a master-taxonomy update.
 
 Use the live Core-Master-Databases routing page before writing:
 https://app.notion.com/p/38ca3e33d58181dd98e4fb8ab31ce3c3
 
-Always verify the real parent by fetching the page after creation or move. The ancestor path must show the expected Core Master data source or database. If the parent is not the intended Core Master Database, the publishing task is not complete.
+Always verify the real parent by fetching the page after creation or move. The ancestor path must show the expected Core Content data source or database. If the parent is not the intended Core Content Database, the publishing task is not complete.
 
-## Core Master Memory Wiki Mirror Rule
-Every Notion Core Master Database record must have a corresponding Memory Wiki entry for agent retrieval.
+## Core Content Memory Wiki Mirror Rule
+Every Notion Core Content Database record must have a corresponding Memory Wiki entry for agent retrieval when it contains durable knowledge agents should later use.
 
-When creating or updating a Core Master record, also create or update the matching wiki page in the same run:
+When creating or updating a durable Core Content record, also create or update the matching wiki page in the same run:
 
 - People: create or update a Memory Wiki `entities/` page for each person.
 - Companies, clients, prospects, tools, platforms, products, services, offers, and projects: create or update a Memory Wiki `entities/` page.
@@ -53,22 +55,22 @@ When creating or updating a Core Master record, also create or update the matchi
 
 For Notion People records, the Memory Wiki entity page is mandatory. Use `wiki/entities/<person-slug>.md` unless the active wiki instructions require a people subfolder.
 
-Do not mark Notion publishing complete until each Core Master page has a paired Memory Wiki file listed in the completion report. If many Core Master records are being created, process them as pairs: Notion record plus wiki mirror, then the next record.
+Do not mark Notion publishing complete until each durable Core Content page that needs agent retrieval has a paired Memory Wiki file listed in the completion report. If many Core Content records are being created, process them as pairs: Notion record plus wiki mirror, then the next record.
 
-If a wiki mutation tool cannot create the required page type, manually create the Markdown file with proper frontmatter. If the wiki cannot be written at all, stop before bulk-creating Core Master records and ask Jack whether to proceed with a Notion-only partial.
+If a wiki mutation tool cannot create the required page type, manually create the Markdown file with proper frontmatter. If the wiki cannot be written at all, stop before bulk-creating durable Core Content records and ask Jack whether to proceed with a Notion-only partial.
 
 ## Publishing Steps
 ### Use small-bite publishing by default
 For a new broad research topic or first assignment, create or update the one best Notion record first.
 
-Do not create a broad Core Master record set, multiple database pages, or a Z-Connections network unless Jack explicitly asks for full staged publishing or tells the agent to continue after the first bite.
+Do not create a broad Core Content record set, multiple database pages, or a Z-Connections network unless Jack explicitly asks for full staged publishing or tells the agent to continue after the first bite.
 
 Use Z-Connections only for evidence-backed links that are useful now. Leave speculative relationships as follow-up recommendations.
 
 ### Search before creating
 Check Notion for an existing record on the topic.
 
-Search broadly enough to find an existing Core Master record, related page, or prior draft before creating anything new.
+Search broadly enough to find an existing Core Content record, related page, or prior draft before creating anything new.
 
 If a matching Notion page already exists, update that record instead of creating a duplicate.
 
@@ -78,12 +80,12 @@ Create a new page only when no suitable record exists, the existing record is ab
 Decide the record action after search:
 
 - Create a new page only when no suitable record exists.
-- Move an existing page when the right record exists outside the correct Core Master Database.
-- Update the existing page in place when it already lives in the correct Core Master Database.
+- Move an existing page when the right record exists outside the correct Core Content Database.
+- Update the existing page in place when it already lives in the correct Core Content Database.
 
-Do not execute the write yet. First select the correct Core Master Database, matching Research Template, Knowledge-Use, Business-Area, Z-Knowledge, and required properties below.
+Do not execute the write yet. First select the correct Core Content Database, matching Research Template, Knowledge-Use, Business-Area, Z-Knowledge, and required properties below.
 
-### Select the Core Master Database and matching Research Template
+### Select the Core Content Database and matching Research Template
 Use the Core-Master-Databases page to select the correct database. Do not guess from memory if the routing page is available.
 
 Use the Page/Research-Templates page at the same time and select the matching template for the chosen database and record type:
@@ -117,9 +119,11 @@ These properties are strictly required whenever they exist on the target databas
 
 Set `Sensitivity` to Internal by default unless the source clearly requires Public, Client Confidential, Sensitive, or Do Not Share.
 
-For every Core Master Database page created or updated, `Z-Knowledge` is mandatory when that property exists. Select the best matching Z-Knowledge value from the live database options, using `references/z-knowledge-folder-map.md` and the record's primary business purpose.
+`Creator` must use the linked Agent Registry relation. Select exactly one creator when the Notion property supports a one-page relation limit. Do not type creator names into free-text fields or create new master values without approval.
 
-Do not leave `Z-Knowledge` blank on a Core Master row. If no existing option fits, stop before finalizing the record and report the missing option/value needed for Jack's review.
+For every Core Content Database page created or updated, `Z-Knowledge` is mandatory when that property exists. Select the best matching Z-Knowledge value from the live database options, using `references/z-knowledge-folder-map.md` and the record's primary business purpose.
+
+Do not leave `Z-Knowledge` blank on a Core Content row. If no existing option fits, stop before finalizing the record and report the missing option/value needed for Jack's review.
 
 Fill `Knowledge-Use` using the instructions in `references/core-operating-properties.md`.
 
@@ -128,13 +132,13 @@ Also fill other obvious properties such as `Source Links`, next action, owner, r
 If the database does not have the agent's name as a valid option, do not force an invalid value. Keep authorship in the page body/frontmatter and report the missing option.
 
 ### Execute the Notion write
-If no matching page exists, create the page directly inside the correct Core Master database data source.
+If no matching page exists, create the page directly inside the correct Core Content database data source.
 
-If a matching page exists outside the correct Core Master database, move that existing page into the correct Core Master database data source, then update it.
+If a matching page exists outside the correct Core Content database, move that existing page into the correct Core Content database data source, then update it.
 
-If the page is already in the correct Core Master database, update it in place.
+If the page is already in the correct Core Content database, update it in place.
 
-After each Core Master create, move, or update, create or update the paired Memory Wiki artifact before moving on to the next Core Master record.
+After each durable Core Content create, move, or update, create or update the paired Memory Wiki artifact before moving on to the next Core Content record when agent retrieval is required.
 
 ### Complete the template body
 Prioritize the Decision Brief and Research Header.
@@ -163,14 +167,14 @@ Confirm and report:
 - that all required properties are filled in
 - that the body contains a useful Decision Brief and Research Header or closest matching template sections
 
-If the final fetched parent is a folder page, category page, or non-Core database, the Notion task is not done.
+If the final fetched parent is a folder page, category page, or non-Core Content database, the Notion task is not done.
 
-If `Z-Knowledge` exists and is blank, the Core Master Database task is not done.
+If `Z-Knowledge` exists and is blank, the Core Content Database task is not done.
 
-If any required property exists and is blank, the Core Master Database task is not done unless the missing value is unavailable in live Notion options and is reported for Jack's review.
+If any required property exists and is blank, the Core Content Database task is not done unless the missing value is unavailable in live Notion options and is reported for Jack's review.
 
 ### 2. Wiki Verification, When Wiki Was Also Used
-If a Core Master Database page was created or updated, wiki verification is required because the Memory Wiki mirror is mandatory. Do not summarize wiki lint loosely.
+If a durable Core Content Database page was created or updated and mirrored to the wiki, wiki verification is required. Do not summarize wiki lint loosely.
 
 Report these checks separately:
 
@@ -190,11 +194,11 @@ If claiming a memory note was saved, include the exact memory path and, when ava
 Report:
 
 - Notion search performed and whether an existing record was found.
-- Core Master Database used.
+- Core Content Database used.
 - Final fetched parent database or data source and ancestor path.
 - Template used or closest template chosen.
 - Direct Notion page link.
-- Paired Memory Wiki file for each Core Master page created or updated.
+- Paired Memory Wiki file for each durable Core Content page created or updated.
 - Properties filled.
 - Z-Connections created or updated, when relevant, including status and evidence confidence.
 - Any invalid or unavailable property values.

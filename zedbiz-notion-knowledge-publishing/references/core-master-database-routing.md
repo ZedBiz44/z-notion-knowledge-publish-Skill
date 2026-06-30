@@ -1,6 +1,6 @@
-# Core Master Database Routing
+# Core Content Database Routing
 
-Use this reference to choose the correct ZedBiz Core Master Database before creating, moving, or updating a Notion record.
+Use this reference to choose the correct ZedBiz Core Content Database before creating, moving, or updating a working Notion record.
 
 Live source of truth:
 - Core-Master-Databases: https://app.notion.com/p/38ca3e33d58181dd98e4fb8ab31ce3c3
@@ -8,11 +8,20 @@ Live source of truth:
 
 Always fetch the live Core-Master-Databases page before writing, because it contains the current database and data-source links.
 
-## Routing Rules
+## Core Master Database Guardrail
 
+Core Master Databases are controlled lookup/reference databases used by relation fields. Agents may read them, but must not add, rename, archive, delete, merge, or otherwise change rows unless Jack explicitly asks for a master-taxonomy update.
+
+Core Master Databases:
 - Z-Knowledge-Core: top-level ZedBiz knowledge areas and folder codes.
 - Business-Area: master taxonomy, business folder structure, ownership, review cycles, and Drive-folder context.
-- Knowledge-Use: controlled ZedBiz action-use taxonomy that answers what ZedBiz will do with the information, such as Resource, Idea, Affiliate, Partnership, Info-Marketing, Lead-Source, Personal-Learning, Content-Creation, Tool-Integration, Competitive-Intel, Client-Success, or Case-Study.
+- Knowledge-Use: controlled ZedBiz action-use taxonomy that answers what ZedBiz will do with the information, such as Idea, Affiliate, Partnership, Info-Marketing, Lead-Source, Personal-Learning, Content-Creation, Tool-Integration, Competitive-Intel, Client-Success, or Case-Study.
+- VA-Team: controlled VA registry for Primary VA and VA Relevance relations.
+- Z-Connections: controlled graph layer for evidence-backed relationships between records.
+- Agent-Registry: controlled source for Creator, Primary Agent, and Agent Relevance relations.
+
+## Core Content Routing Rules
+
 - Knowledge Library: durable business knowledge, strategy notes, SOP-like reference material, frameworks, decisions, lessons learned, and summaries.
 - Ventures: active business projects, campaigns, rollouts, venture ideas, strategic initiatives, and new business directions.
 - People: creators, experts, partners, influencers, vendors, media contacts, competitors as individuals, and other relationship-based records.
@@ -39,11 +48,11 @@ Always fetch the live Core-Master-Databases page before writing, because it cont
 - If the main decision is market fit, positioning, or offer structure, use Products, Offers, or Services.
 - If the item is a durable reusable business lesson, use Knowledge Library.
 - If the item is an early idea, use Marketing Ideas until it is validated.
-- If the item is a specific source-backed investigation, use Research unless a more specific Core Master Database clearly fits.
+- If the item is a specific source-backed investigation, use Research unless a more specific Core Content Database clearly fits.
 - If the item is a file outside Notion, use External Files and link the permanent storage location.
 - If the item is a person connected to marketing, partnership, reputation, or influence, use People.
-- If a page already exists in the wrong location, move it into the correct Core Master Database rather than creating a duplicate.
+- If a page already exists in the wrong location, move it into the correct Core Content Database rather than creating a duplicate.
 
 ## Verification
 
-After creating or moving a record, fetch the final page and confirm the ancestor path shows the intended Core Master database or data source. A folder page, index page, or related property is not enough.
+After creating or moving a record, fetch the final page and confirm the ancestor path shows the intended Core Content database or data source. A folder page, index page, or related property is not enough.

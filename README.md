@@ -4,7 +4,7 @@ Source repo for the `zedbiz-notion-knowledge-publishing` OpenClaw/Codex skill.
 
 ## Purpose
 
-This skill publishes ZedBiz knowledge into the correct Notion Core Master Database using the Core-Master-Databases routing index and Page/Research-Templates, with final parent verification.
+This skill publishes ZedBiz knowledge into the correct Notion Core Content Database using the Core-Master-Databases routing index and Page/Research-Templates, with final parent verification. Core Master Databases are treated as controlled lookup/reference lists unless Jack explicitly asks for taxonomy maintenance.
 
 ## Skill Folder
 
