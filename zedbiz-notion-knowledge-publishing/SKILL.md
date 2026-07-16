@@ -23,6 +23,20 @@ https://app.notion.com/p/38ca3e33d58181dd98e4fb8ab31ce3c3
 Use the official Page/Research-Templates page to choose the matching template:
 https://app.notion.com/p/383a3e33d581808cab86f2971570ad3d
 
+## External Memory Provider Interaction Rule
+
+Use the active external memory provider as working memory, not as the final source of truth.
+
+- Use Hindsight for shared working memory across related agents or groups.
+- Use Mem0 for preferences, decisions, lessons learned, and handoff cues.
+- Use LanceDB for semantic recall and search across an agent's working memory.
+- Use recalled material to find context, patterns, prior decisions, and source pointers, but verify important claims before publishing them.
+- External memory can inform a Notion record; it cannot replace the required Notion parent, properties, template sections, sources, verification, or corresponding Memory Wiki artifact.
+- When Jack or other ZedBiz humans need to review, use, decide on, or act from the knowledge, create or update the correct Z-Knowledge Notion record.
+- Do not paste raw conversations or full provider records into Notion. Publish the smallest useful human-readable decision, summary, or action record with the necessary evidence.
+
+External memory may surface context, patterns, or prior decisions, but durable ZedBiz knowledge is not complete until it is promoted to the correct Memory Wiki artifact and, when human review or use is needed, the correct Z-Knowledge Notion record.
+
 ## Reference Navigation
 Keep live Notion as the source of truth for current database schemas, data-source IDs, template pages, and property options. Use these bundled references only as quick decision support:
 
