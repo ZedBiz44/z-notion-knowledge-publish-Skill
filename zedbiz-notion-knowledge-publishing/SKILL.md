@@ -25,12 +25,17 @@ https://app.notion.com/p/383a3e33d581808cab86f2971570ad3d
 
 ## External Memory Provider Interaction Rule
 
-Use the active external memory provider as working memory, not as the final source of truth.
+Use the active external memory provider as the agent's Quick Recall Activity Index and first recall surface, not as the final source of truth.
 
 - Use Hindsight for shared working memory across related agents or groups.
 - Use Mem0 for preferences, decisions, lessons learned, and handoff cues.
 - Use LanceDB for semantic recall and search across an agent's working memory.
-- Use recalled material to find context, patterns, prior decisions, and source pointers, but verify important claims before publishing them.
+- Before every meaningful assignment, research request, client interaction, system update, decision, handoff, or continuation of earlier work, recall related activity from the applicable provider first. Do not wait for the user to ask whether prior context exists.
+- During the same interaction, create or update one compact activity memory when meaningful work is assigned, important information or operating instructions are supplied, or the work's status changes. Record the subject, what happened, current status, agent or source, timestamp, authoritative location when one exists, and next action or handoff.
+- Save the quick-recall index even when no Memory Wiki, Notion, or GitHub artifact is required. A response such as `no memories were changed` is incorrect when meaningful context or instructions were received and should be remembered later.
+- Update an existing activity memory when practical instead of creating duplicates. Do not store full research, documents, transcripts, raw logs, secrets, trivial chatter, disposable calculations, or redundant copies in the provider.
+- Verify the memory write or update succeeded before reporting completion. If it fails, report the memory-capture failure instead of implying the work is fully recorded.
+- Treat the provider as the first recall surface, not the highest authority. Verify important claims before publishing them.
 - External memory can inform a Notion record; it cannot replace the required Notion parent, properties, template sections, sources, verification, or corresponding Memory Wiki artifact.
 - When Jack or other ZedBiz humans need to review, use, decide on, or act from the knowledge, create or update the correct Z-Knowledge Notion record.
 - Do not paste raw conversations or full provider records into Notion. Publish the smallest useful human-readable decision, summary, or action record with the necessary evidence.
