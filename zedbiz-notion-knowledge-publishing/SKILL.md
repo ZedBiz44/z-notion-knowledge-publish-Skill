@@ -7,6 +7,17 @@ metadata:
 
 # zedbiz-notion-knowledge-publishing
 
+## Mandatory Notion Access Route
+
+ZedBiz agents access Notion through the Codex OAuth passthrough. This is the authoritative Notion route and provides the same full Notion access available to Cody.
+
+- Use the Notion tools from the Codex Apps connector for every Notion search, fetch, database query, create, update, move, and verification step.
+- If the Notion tools are deferred, use `tool_search` to load the Codex Apps Notion tools before doing any Notion work.
+- Do not use `/app/skills/notion`, `ntn`, `NOTION_API_TOKEN`, or the standalone integration named `openclaw` for ZedBiz Notion work.
+- Do not use a standalone integration `404 object_not_found` as evidence that the agent lacks Notion access.
+- If the Codex OAuth passthrough or Codex Apps Notion tools cannot be loaded, report that exact passthrough failure. Do not silently fall back to the standalone integration.
+- Do not ask Jack to share pages or databases with the `openclaw` integration unless he explicitly directs the agent to use that separate route.
+
 ## Purpose
 Publish assigned key ZedBiz knowledge into the Z-Knowledge Teamspace in Notion in an organized fashion so it can be referenced and displayed in the Z-Knowledge main folder/page system.
 
