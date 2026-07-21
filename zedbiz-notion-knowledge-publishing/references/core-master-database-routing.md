@@ -1,6 +1,9 @@
-# Core Content Database Routing
+Exit code: 0
+Wall time: 0.3 seconds
+Output:
+# Core Master Database Routing
 
-Use this reference to choose the correct ZedBiz Core Content Database before creating, moving, or updating a working Notion record.
+Use this reference to choose the correct ZedBiz Core Master Database before creating, moving, or updating a Notion record.
 
 Live source of truth:
 - Core-Master-Databases: https://app.notion.com/p/38ca3e33d58181dd98e4fb8ab31ce3c3
@@ -8,24 +11,15 @@ Live source of truth:
 
 Always fetch the live Core-Master-Databases page before writing, because it contains the current database and data-source links.
 
-## Core Master Database Guardrail
+## Routing Rules
 
-Core Master Databases are controlled lookup/reference databases used by relation fields. Agents may read them, but must not add, rename, archive, delete, merge, or otherwise change rows unless Jack explicitly asks for a master-taxonomy update.
-
-Core Master Databases:
 - Z-Knowledge-Core: top-level ZedBiz knowledge areas and folder codes.
 - Business-Area: master taxonomy, business folder structure, ownership, review cycles, and Drive-folder context.
-- Knowledge-Use: controlled ZedBiz action-use taxonomy that answers what ZedBiz will do with the information, such as Idea, Affiliate, Partnership, Info-Marketing, Lead-Source, Personal-Learning, Content-Creation, Tool-Integration, Competitive-Intel, Client-Success, or Case-Study.
-- VA-Team: controlled VA registry for Primary VA and VA Relevance relations.
-- Z-Connections: controlled graph layer for evidence-backed relationships between records.
-- Agent-Registry: controlled source for Creator, Primary Agent, and Agent Relevance relations.
-
-## Core Content Routing Rules
-
+- Knowledge-Use: controlled ZedBiz action-use taxonomy that answers what ZedBiz will do with the information, such as Resource, Idea, Affiliate, Partnership, Info-Marketing, Lead-Source, Personal-Learning, Content-Creation, Tool-Integration, Competitive-Intel, Client-Success, or Case-Study.
 - Knowledge Library: durable business knowledge, strategy notes, SOP-like reference material, frameworks, decisions, lessons learned, and summaries.
 - Ventures: active business projects, campaigns, rollouts, venture ideas, strategic initiatives, and new business directions.
 - People: creators, experts, partners, influencers, vendors, media contacts, competitors as individuals, and other relationship-based records.
-- Clients: active, paused, past, or strategic client account records.
+- Business: companies and operating businesses, including active, paused, past, or strategic client businesses. Use client properties and Z-Knowledge values inside the Business record; there is no separate Clients Core Master Database.
 - Prospects: leads, referrals, sales opportunities, discovery notes, proposals, and follow-up context.
 - Offers: packages, bundles, promises, price logic, funnel strategy, and sales offers.
 - Products: productized offers, digital products, templates, courses, info products, and build/adopt/recommend product decisions.
@@ -38,21 +32,24 @@ Core Master Databases:
 - Templates: reusable structures, checklists, document frameworks, prompt structures, client deliverable shells, and internal execution templates.
 - Marketing Swipes: external marketing examples, emails, posts, ads, headlines, sales pages, CTAs, and persuasion examples.
 - Tools: software, SaaS, plugins, AI tools, WordPress themes, CRM systems, automation platforms, reporting tools, and technical resources.
-- Research: dated web research, competitive intelligence, market findings, source-backed scans, and research that has not yet become a more specific record type.
+- Research: a research project, study, investigation, comparison, or cross-topic evidence package that is itself the durable subject and does not belong to a more specific Core.
 - Websites: ZedBiz, client, directory, funnel, landing-page, portfolio, and info-site web properties.
 - Videos: YouTube, social clips, course videos, client explainers, ads, webinars, tutorials, interviews, and training videos.
 
 ## Tie Breakers
 
+- Route by what the record is about, not by the fact that research was performed. Research is a method, not the automatic destination.
+- Research about one tool belongs in Tools; research about one person belongs in People; research about one business belongs in Business; research about one website belongs in Websites.
 - If the main decision is software adoption, use Tools.
 - If the main decision is market fit, positioning, or offer structure, use Products, Offers, or Services.
 - If the item is a durable reusable business lesson, use Knowledge Library.
 - If the item is an early idea, use Marketing Ideas until it is validated.
-- If the item is a specific source-backed investigation, use Research unless a more specific Core Content Database clearly fits.
+- Use Research only when the investigation itself is the reusable record, spans subjects, or no more specific Core clearly owns it.
 - If the item is a file outside Notion, use External Files and link the permanent storage location.
 - If the item is a person connected to marketing, partnership, reputation, or influence, use People.
-- If a page already exists in the wrong location, move it into the correct Core Content Database rather than creating a duplicate.
+- If a page already exists in the wrong location, move it into the correct Core Master Database rather than creating a duplicate.
 
 ## Verification
 
-After creating or moving a record, fetch the final page and confirm the ancestor path shows the intended Core Content database or data source. A folder page, index page, or related property is not enough.
+After creating or moving a record, fetch the final page and confirm the ancestor path shows the intended Core Master database or data source. A folder page, index page, or related property is not enough.
+
