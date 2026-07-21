@@ -36,6 +36,7 @@ Always fetch the live Core-Master-Databases page before writing, because it cont
 ## Tie Breakers
 
 - Route by what the record is about, not by the fact that research was performed. Research is a method, not the automatic destination.
+- Decide the destination database independently from Page-Type. `Research` may be the Page-Type while Tools, People, Business, Websites, or another subject Core remains the destination database.
 - Research about one tool belongs in Tools; research about one person belongs in People; research about one business belongs in Business; research about one website belongs in Websites.
 - If the main decision is software adoption, use Tools.
 - If the main decision is market fit, positioning, or offer structure, use Products, Offers, or Services.
@@ -48,5 +49,5 @@ Always fetch the live Core-Master-Databases page before writing, because it cont
 
 ## Verification
 
-After creating or moving a record, fetch the final page and confirm the ancestor path shows the intended Core Master database or data source. A folder page, index page, or related property is not enough.
+Before writing, state the destination database and Page-Type separately and confirm that the destination is justified by the durable subject. After creating or moving a record, fetch the final page and confirm the ancestor path shows the intended Core Master database or data source. A folder page, index page, Page-Type, or related property is not enough.
 
