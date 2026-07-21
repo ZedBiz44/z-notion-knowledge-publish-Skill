@@ -1,6 +1,6 @@
 ---
 name: "zedbiz-notion-knowledge-publishing"
-description: "Publish assigned key ZedBiz knowledge into the Z-Knowledge Teamspace in Notion using the correct Core Content Database, matching Page/Research Template, Z-Knowledge key, Business-Area value, and Knowledge-Use value so humans can review, filter, use, and act on it. Use this skill whenever a request mentions Z-Knowledge, zKnowledge, zedknowledge, or publishing knowledge into the ZedBiz Notion knowledge system."
+description: "Publish every meaningful ZedBiz assignment, reusable finding, user-supplied durable fact, deliverable, newly encountered durable entity, and uncaptured historical agent result into the correct Z-Knowledge Core Content Database with the proper Page-Type, template, fields, Z-Code, and Memory Wiki mirror. Use for work, observations, capability statements, relationships, decisions, corrections, and backfill even when the user never says Z-Knowledge, save, publish, or research."
 metadata:
   short-description: Publish ZedBiz knowledge to Notion
 ---
@@ -23,7 +23,11 @@ Publish assigned key ZedBiz knowledge into the Z-Knowledge Teamspace in Notion i
 
 AI agents use this skill to publish assigned key knowledge into Notion for human retrieval. The goal is for Jack and the ZedBiz team to review, filter, use, and act on the information.
 
-Any time a request mentions Z-Knowledge, zKnowledge, zedknowledge, or publishing knowledge into the ZedBiz Notion knowledge system, use this process.
+Use this process for every meaningful ZedBiz assignment or reusable finding. Do not wait for a request to mention Z-Knowledge, saving, publishing, research, or documentation. A substantive answer that remains only in chat is incomplete.
+
+If a new durable entity appears while completing another project, search for its Core record and create its foundational Brief when absent unless the assignment clearly requires another Page-Type. Publish the useful sanitized result; do not publish secrets, raw transient logs, or duplicated chatter.
+
+Treat a meaningful user statement as publishable knowledge even when it contains no request. Update the appropriate Brief and Wiki mirror. If historical research or analysis is discovered without its pair, backfill it and record both the original activity date and the later publication date honestly.
 
 Use this skill when research, a useful finding, a business summary, a client or prospect note, a tool review, a website review, a video review, a product review, or an SOP needs a human-readable Notion record.
 
