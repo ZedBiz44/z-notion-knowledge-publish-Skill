@@ -1,3 +1,6 @@
+Exit code: 0
+Wall time: 0.3 seconds
+Output:
 ---
 name: "zedbiz-notion-knowledge-publishing"
 description: "Publish assigned key ZedBiz knowledge into the Z-Knowledge Teamspace in Notion using the correct Core Content Database, matching Page/Research Template, Z-Knowledge key, Business-Area value, and Knowledge-Use value so humans can review, filter, use, and act on it. Use this skill whenever a request mentions Z-Knowledge, zKnowledge, zedknowledge, or publishing knowledge into the ZedBiz Notion knowledge system."
@@ -74,7 +77,7 @@ https://app.notion.com/p/38ca3e33d58181dd98e4fb8ab31ce3c3
 Always verify the real parent by fetching the page after creation or move. The ancestor path must show the expected Core Content data source or database. If the parent is not the intended Core Content Database, the publishing task is not complete.
 
 ## Core Content Memory Wiki Mirror Rule
-Every Notion Core Content Database record must have a corresponding Memory Wiki entry for agent retrieval when it contains durable knowledge agents should later use.
+Every Notion Core Content Database record must have a corresponding Memory Wiki entry for agent retrieval.
 
 When creating or updating a durable Core Content record, also create or update the matching wiki page in the same run:
 
@@ -86,17 +89,19 @@ When creating or updating a durable Core Content record, also create or update t
 
 For Notion People records, the Memory Wiki entity page is mandatory. Use `wiki/entities/<person-slug>.md` unless the active wiki instructions require a people subfolder.
 
-Do not mark Notion publishing complete until each durable Core Content page that needs agent retrieval has a paired Memory Wiki file listed in the completion report. If many Core Content records are being created, process them as pairs: Notion record plus wiki mirror, then the next record.
+Do not mark Notion publishing complete until every changed Core Content page has a paired Memory Wiki file listed in the completion report. If many Core Content records are being created, process them as pairs: Notion record plus wiki mirror, then the next record.
 
 If a wiki mutation tool cannot create the required page type, manually create the Markdown file with proper frontmatter. If the wiki cannot be written at all, stop before bulk-creating durable Core Content records and ask Jack whether to proceed with a Notion-only partial.
 
 ## Publishing Steps
-### Use small-bite publishing by default
-For a new broad research topic or first assignment, create or update the one best Notion record first.
+### Use autonomous small-bite publishing by default
+For a new broad research topic or first assignment, create or update one paired Notion/Wiki record at a time, verify it, save progress, and continue through the justified records.
 
-Do not create a broad Core Content record set, multiple database pages, or a Z-Connections network unless Jack explicitly asks for full staged publishing or tells the agent to continue after the first bite.
+Do not create unnecessary database pages or speculative Z-Connections. Create only what the assignment justifies, but never ask Jack to say "continue" between ordinary records or stages. The assignment authorizes the routine publishing sequence through completion.
 
 Use Z-Connections only for evidence-backed links that are useful now. Leave speculative relationships as follow-up recommendations.
+
+Evaluate the obvious stable relationships for every new record. Create a Z-Connection when the counterpart exists, its identity is verified, and the relationship is useful. If none are created, report the exact candidate relationships checked and why they were skipped; do not merely say "none were created."
 
 ### Search before creating
 Check Notion for an existing record on the topic.
@@ -106,6 +111,16 @@ Search broadly enough to find an existing Core Content record, related page, or 
 If a matching Notion page already exists, update that record instead of creating a duplicate.
 
 Create a new page only when no suitable record exists, the existing record is about a different item, or the research needs a separate standalone record.
+
+### Complete the Z-Code allocator gate
+
+- Load `request-z-code` before creating a new Core Content record or completing an existing Core record with a blank, questionable, or conflicting Z-Code.
+- Use allocator lookup before allocation and reuse only an allocator-authoritative complete topic identity that matches the record.
+- For a new record, reserve the Z-Code before the Notion create, write the exact reserved code, fetch and verify the page, then confirm the allocation.
+- For an existing valid record, verify its current allocation and retain it.
+- Never calculate, guess, copy, increment, or manually invent a Z-Code.
+- Never create or report a Core Content record as complete with a blank Z-Code.
+- If the approved allocator or `request-z-code` skill cannot be invoked, stop before creating the new record and report that genuine blocker. "No approved allocator was invoked" is not an acceptable post-publication completion state.
 
 ### Create, move, or update the Notion record
 Decide the record action after search:
@@ -238,3 +253,4 @@ Report:
 - ZedBiz custom frontmatter lint exact result if wiki was used, or a clear note that host-side custom lint is required.
 - Exact memory path if a daily memory note is claimed.
 - Any unclear routing choices or follow-up review needed.
+
