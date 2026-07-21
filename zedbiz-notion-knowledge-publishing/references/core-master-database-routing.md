@@ -35,9 +35,12 @@ Always fetch the live Core-Master-Databases page before writing, because it cont
 
 ## Tie Breakers
 
-- Route by what the record is about, not by the fact that research was performed. Research is a method, not the automatic destination.
+- Treat each Master Content Database as an encapsulating entity or operating context.
+- Route to the entity or initiative that owns and will use the output, not automatically to the source examined. Research is a method, not the automatic destination.
 - Decide the destination database independently from Page-Type. `Research` may be the Page-Type while Tools, People, Business, Websites, or another subject Core remains the destination database.
-- Research about one tool belongs in Tools; research about one person belongs in People; research about one business belongs in Business; research about one website belongs in Websites.
+- A website used as evidence does not automatically belong in Websites. Use `People / Website` when analyzing how a person presents themselves, `People / Content` for general content ideas about that person, and `Ventures / Content` when the output exists to advance an established venture.
+- Use Websites when the web property itself is the entity being catalogued, managed, compared, or improved.
+- For generic research without definitive output criteria, find the owning entity's Brief and create it if absent. Brief is the foundational Page-Type under every Master Content Database.
 - If the main decision is software adoption, use Tools.
 - If the main decision is market fit, positioning, or offer structure, use Products, Offers, or Services.
 - If the item is a durable reusable business lesson, use Knowledge Library.
@@ -49,5 +52,5 @@ Always fetch the live Core-Master-Databases page before writing, because it cont
 
 ## Verification
 
-Before writing, state the destination database and Page-Type separately and confirm that the destination is justified by the durable subject. After creating or moving a record, fetch the final page and confirm the ancestor path shows the intended Core Master database or data source. A folder page, index page, Page-Type, or related property is not enough.
+Before writing, state the source examined, requested purpose, owning entity or initiative, destination database, and Page-Type separately. Confirm the destination is justified by ownership and intended use. After creating or moving a record, fetch the final page and confirm the ancestor path shows the intended Core Master database or data source. A folder page, index page, Page-Type, source type, or related property is not enough.
 
