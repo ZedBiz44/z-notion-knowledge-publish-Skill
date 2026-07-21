@@ -1,6 +1,3 @@
-Exit code: 0
-Wall time: 0.3 seconds
-Output:
 # Core Master Database Routing
 
 Use this reference to choose the correct ZedBiz Core Master Database before creating, moving, or updating a Notion record.
