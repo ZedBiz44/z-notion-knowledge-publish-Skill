@@ -1,6 +1,3 @@
-Exit code: 0
-Wall time: 0.3 seconds
-Output:
 ---
 name: "zedbiz-notion-knowledge-publishing"
 description: "Publish assigned key ZedBiz knowledge into the Z-Knowledge Teamspace in Notion using the correct Core Content Database, matching Page/Research Template, Z-Knowledge key, Business-Area value, and Knowledge-Use value so humans can review, filter, use, and act on it. Use this skill whenever a request mentions Z-Knowledge, zKnowledge, zedknowledge, or publishing knowledge into the ZedBiz Notion knowledge system."
