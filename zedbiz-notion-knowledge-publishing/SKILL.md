@@ -131,10 +131,30 @@ Do not execute the write yet. First select the correct Core Content Database, ma
 ### Select the Core Content Database and matching Research Template
 Use the Core-Master-Databases page to select the correct database. Do not guess from memory if the routing page is available.
 
+Select the destination database by the durable subject, independently from Page-Type. A `Research` Page-Type about one tool belongs in Tools; about one person, People; about one business, Business; about one website, Websites. Use the Research database only when the investigation itself is the durable subject or no more specific Core owns it. Before writing, state both `Destination Database` and `Page-Type` explicitly.
+
 Use the Page/Research-Templates page at the same time and select the matching template for the chosen database and record type:
 https://app.notion.com/p/383a3e33d581808cab86f2971570ad3d
 
 If an exact template is unavailable, use the closest practical template and explain the choice.
+
+### Build And Validate The Page-Name
+
+- Use the allocator-authoritative Name-Key; do not extend it with the descriptor or Page-Type.
+- Choose the actual Page-Type from the live target schema.
+- Add a concise descriptor that distinguishes this record from sibling records.
+- Compose the exact title as `[Name-Key]-[Page-Type]-[Descriptor]`.
+- Require 3-8 dash-separated words total. Capitalize meaningful words and remove filler.
+- The Page-Name must begin exactly with `${Name-Key}-${Page-Type}-`.
+- Do not insert `Person`, `Tool`, `Business`, or another subject label as a fake Page-Type when the actual Page-Type is Brief, Research, Biz-Plan, Source, or another live value.
+- The Page-Type sent to the allocator must equal the final Notion Page-Type. If it does not, stop before allocator confirmation and correct it through `request-z-code`.
+
+Examples:
+
+- `Emily-Hirsh-Brief-Embodied-Marketing-Profile`
+- `Doug-Boughton-Brief-Community-Marketing-Profile`
+- `Grok-AI-Research-ZedBiz-Tool-Assessment`
+- `Trish-Lindsey-RVT-Services-Research-Website-Market-Recommendations`
 
 ### Identify Knowledge-Use, Business-Area, and Z-Knowledge
 Read `references/core-operating-properties.md` and follow its property instructions exactly.
@@ -205,6 +225,8 @@ Confirm and report:
 - final parent database or data source name
 - final parent data source ID when available
 - that the title property is populated using the actual title property for that database
+- that the Page-Name exactly follows `[Name-Key]-[Page-Type]-[Descriptor]`, begins with the allocator-authoritative Name-Key plus the actual Page-Type, and contains 3-8 dash-separated words
+- that allocator Page-Type equals final Notion Page-Type
 - that `Z-Knowledge` is filled when that property exists
 - that `Business-Area` and `Knowledge-Use` are filled when those properties exist
 - that all required properties are filled in
