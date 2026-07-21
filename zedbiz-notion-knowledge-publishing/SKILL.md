@@ -131,7 +131,7 @@ Do not execute the write yet. First select the correct Core Content Database, ma
 ### Select the Core Content Database and matching Research Template
 Use the Core-Master-Databases page to select the correct database. Do not guess from memory if the routing page is available.
 
-Select the destination database by the durable subject, independently from Page-Type. A `Research` Page-Type about one tool belongs in Tools; about one person, People; about one business, Business; about one website, Websites. Use the Research database only when the investigation itself is the durable subject or no more specific Core owns it. Before writing, state both `Destination Database` and `Page-Type` explicitly.
+Select the destination database as the encapsulating entity or operating context that owns and will use the output, independently from Page-Type and from the source examined. A website may supply evidence for `People / Website`, `People / Content`, or `Ventures / Content`; use Websites only when the web property itself owns the record. For generic research without definitive output criteria, use the owner's existing foundational Brief or create it when absent. Use Research only for a separate investigation/evidence package when no more specific Page-Type or owning Core fits. Before writing, state `Source Examined`, `Requested Purpose`, `Owning Entity Or Initiative`, `Destination Database`, and `Page-Type` explicitly.
 
 Use the Page/Research-Templates page at the same time and select the matching template for the chosen database and record type:
 https://app.notion.com/p/383a3e33d581808cab86f2971570ad3d
@@ -152,9 +152,9 @@ If an exact template is unavailable, use the closest practical template and expl
 Examples:
 
 - `Emily-Hirsh-Brief-Embodied-Marketing-Profile`
+- `Emily-Hirsh-Website-Positioning-Review`
+- `Emily-Hirsh-Content-Website-Ideas`
 - `Doug-Boughton-Brief-Community-Marketing-Profile`
-- `Grok-AI-Research-ZedBiz-Tool-Assessment`
-- `Trish-Lindsey-RVT-Services-Research-Website-Market-Recommendations`
 
 ### Identify Knowledge-Use, Business-Area, and Z-Knowledge
 Read `references/core-operating-properties.md` and follow its property instructions exactly.
