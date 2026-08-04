@@ -1,0 +1,5 @@
+interface:
+  display_name: "Notion Knowledge Publish"
+  short_description: "Publish and verify governed Notion knowledge records"
+  default_prompt: "Use $z-notion-knowledge-publish to publish this record against the live Notion schema and verify the result."
+

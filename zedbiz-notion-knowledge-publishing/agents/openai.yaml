@@ -1,7 +1,0 @@
-interface:
-  display_name: "ZedBiz Notion Publishing"
-  short_description: "Publish ZedBiz knowledge into the right Notion database"
-  default_prompt: "Use $zedbiz-notion-knowledge-publishing to publish this ZedBiz knowledge into the correct Notion Core Master Database with the matching template and required Z-Knowledge properties."
-
-policy:
-  allow_implicit_invocation: true
