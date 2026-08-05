@@ -11,7 +11,7 @@ Always fetch the live target data source before writing. Use the exact property 
 ## Shared Database Properties
 
 - Z-Knowledge: required routing value from the Z-Knowledge-Core master database. Use the live database options and choose the best matching folder code or knowledge area such as Z1AM, Z1ZC, ZMMS, ZVIM, ZVTR, or ZZZR.
-- Creator: required linked relation to Agent Registry. Select exactly one creator when the Notion relation is configured with a one-page limit. Do not type creator names into free-text fields.
+- Creator: required linked relation to Agent Registry. Resolve the calling agent's approved Agent Registry page before writing and select exactly that one relation. Do not type creator names into free-text fields, use the connected integration user, or infer Creator from Primary-Agent or Agent-Relevance.
 - Business-Area: practical business context from the Business-Area database. Use Marketing as the default only when no specific area fits. If a specific area fits, remove Marketing and choose up to two values. See "Business-Area values" below.
 - Knowledge-Use: ZedBiz action-use property from the Knowledge-Use database. It answers, "What will we do with this information?" Choose up to two specific values from the live Knowledge-Use database. See "Knowledge-Use values" below.
 - Purpose: one plain-language sentence describing what the record is and why it exists.
@@ -45,6 +45,8 @@ These properties are strictly required whenever they exist on the target Core Co
 - Sensitivity
 
 Use Internal as the default Sensitivity unless Public, Client Confidential, Sensitive, or Do Not Share is clearly required.
+
+Before finalizing a row, fetch it and confirm Creator contains exactly one Agent Registry relation. A blank Creator is a failed/incomplete write, not an optional cleanup item.
 
 If a required relation or select option is missing from live Notion, do not invent it. Stop before finalizing the row and report the missing value needed for Jack's review. Do not add new rows to Core Master Databases unless Jack explicitly approved a master-taxonomy change.
 
