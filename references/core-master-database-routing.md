@@ -3,10 +3,19 @@
 Use this reference to choose the correct ZedBiz Core Master Database before creating, moving, or updating a Notion record.
 
 Live source of truth:
-- Core-Master-Databases: https://app.notion.com/p/38ca3e33d58181dd98e4fb8ab31ce3c3
+- Content-Master-Databases: https://app.notion.com/p/38ca3e33d58181dd98e4fb8ab31ce3c3
+- Canonical data-source allowlist: `canonical-content-master-databases.md`
 - Blueprint reference: https://app.notion.com/p/389a3e33d581803fa0c8f77b4f211b99
 
-Always fetch the live Core-Master-Databases page before writing, because it contains the current database and data-source links.
+Always fetch the live Content-Master-Databases page before writing, because it contains the current database and data-source links. Then confirm the selected `collection://` ID is present in `canonical-content-master-databases.md`.
+
+## Destination Identity
+
+- Route by the exact canonical data-source ID, not by database name alone.
+- Reject titles or ancestor paths containing `bu-`, `backup`, or `Backup-Temp`, case-insensitively.
+- Reject the known backup parent `cc7a3e33-d581-82bb-9eea-8150d531f945`.
+- If a search result has the right name but a non-canonical data-source ID, do not write to it.
+- If the canonical target cannot be fetched, stop. Do not use a similarly named fallback.
 
 ## Routing Rules
 
