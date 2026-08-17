@@ -1,6 +1,6 @@
 # z-notion-knowledge-publish Pilot and Trigger-Test Record
 
-**Status:** Static package validation is required for this source revision. Target-platform pilot is pending and must complete before broader deployment.
+**Status:** Static package validation passed on `caa4470a03a5`. Target-platform pilot is pending and must complete before broader deployment.
 
 ## Artifact and Environment
 
