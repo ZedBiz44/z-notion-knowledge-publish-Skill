@@ -1,6 +1,6 @@
 ---
 name: z-notion-knowledge-publish
-description: Create, move, or materially update verified knowledge records in Notion using the live schema and approved implementation profile.
+description: Create, move, or materially update verified knowledge records in Notion when a governed record is authorized and its live schema must be verified.
 ---
 
 # Notion Knowledge Publish
@@ -28,3 +28,7 @@ For ZedBiz Core Content Database work, read `references/canonical-content-master
 - When the calling workflow requires memory continuity, return the verified Notion URL so it can store a compact pointer through the active provider's approved procedure.
 
 Notion is an operational publishing surface. The technical definition of this skill remains in its matching GitHub repository.
+
+## Governance and Operational Records
+
+The authoritative technical copy and current deployment evidence are maintained in the [ZedBiz source repository](https://github.com/ZedBiz44/z-notion-knowledge-publish-Skill). Keep implementation, security and rollback, validation, and pilot records in its `docs/` directory. Those operational records are not runtime instructions and are excluded from the generated package.
