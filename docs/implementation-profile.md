@@ -1,6 +1,6 @@
 # z-notion-knowledge-publish Implementation Profile
 
-**Status:** Source package standardized. A target-platform pilot remains required before broader deployment.
+**Status:** Source package standardized; target-platform pilot and VPS1/VPS2 rollout verified on 2026-08-26 MDT.
 
 ## Identity and Ownership
 
@@ -25,7 +25,7 @@ The skill must stay within the authorization conveyed by its invoking task. It d
 | Build command | `bash scripts/build_package.sh` |
 | Structural validation | `python3 scripts/validate_skill.py dist/z-notion-knowledge-publish` |
 | Regression check | `bash scripts/test_default_package_build.sh` |
-| Pilot scope | One isolated or explicitly approved target environment before broader rollout |
+| Pilot scope | Inga on VPS1 for live governed publishing and Harry on VPS2 for isolated discovery before VPS2 fleet rollout |
 
 ## Operating Controls
 
@@ -40,4 +40,5 @@ Changes to the skill source, production deployment, privileges, secrets, or exte
 | Source and static validation | [Validation record](validation-record.md) |
 | Security and rollback review | [Security and rollback review](security-rollback-review.md) |
 | Pilot and trigger evidence | [Pilot and trigger-test record](pilot-test-record.md) |
+| VPS2 deployment evidence | [2026-08-26 deployment record](deployment-record-2026-08-26.md) |
 | Release source | Git commit and deployment record |
