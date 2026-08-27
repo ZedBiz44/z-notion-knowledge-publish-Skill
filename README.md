@@ -29,16 +29,16 @@ This repository is the technical source of truth for `z-notion-knowledge-publish
 Run the repository validation before release or installation. Build a deployable package only when the target runtime or approved rollout requires one.
 
 ```bash
-python3 scripts/validate_skill.py .
+python3 <z-ai-skill-developer-root>/scripts/validate_skill.py --repository .
 bash scripts/build_package.sh
-python3 scripts/validate_skill.py dist/z-notion-knowledge-publish
+python3 <z-ai-skill-developer-root>/scripts/validate_skill.py dist/z-notion-knowledge-publish
 ```
 
 Validate on the actual target runtime after installation. Do not assume discovery paths, credentials, or platform behaviour without checking the live environment.
 
 ## Safety and Approval Boundaries
 
-Verify authorization, destination, and live schema before material changes. Use the smallest safe update, protect restricted content, and obtain explicit approval for destructive or broadly visible changes.
+Verify authorization, destination, and live schema before material changes. For Z-Knowledge work, search only approved canonical data sources, preserve source content when required, and confirm record identities before adding relations.
 
 ## Status and Contributions
 
