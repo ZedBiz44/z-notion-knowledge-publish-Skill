@@ -10,7 +10,7 @@ This repository is the technical source of truth for `z-notion-knowledge-publish
 
 ## When Not to Use It
 
-- Use it for unverified research, temporary notes, or material that has not been authorized for publication.
+- Do not use this skill for unverified research, temporary notes, or material that has not been authorized for publication.
 - Assume database fields, parent pages, or access permissions without inspecting the live Notion structure.
 - Publish restricted, private, or credential-bearing information into an inappropriate workspace location.
 
@@ -38,7 +38,7 @@ Validate on the actual target runtime after installation. Do not assume discover
 
 ## Safety and Approval Boundaries
 
-Verify authorization, destination, and live schema before material changes. For Z-Knowledge work, search only approved canonical data sources, preserve source content when required, and confirm record identities before adding relations.
+Verify authorization, destination, and live schema before material changes. For Z-Knowledge work, search only approved canonical data sources, preserve source content when required, and confirm record identities before adding relations. Keep secrets out of governed records and obtain required approval for destructive or broadly visible changes.
 
 ## Status and Contributions
 
