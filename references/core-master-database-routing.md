@@ -15,6 +15,7 @@ Always fetch the live Content-Master-Databases page before writing, because it c
 - Reject titles or ancestor paths containing `bu-`, `backup`, or `Backup-Temp`, case-insensitively.
 - Reject the known backup parent `cc7a3e33-d581-82bb-9eea-8150d531f945`.
 - If a search result has the right name but a non-canonical data-source ID, do not write to it.
+- Scope Z-Knowledge record and duplicate searches to the approved canonical Z-Knowledge data sources. Do not treat workspace-wide search results as records to update.
 - If the canonical target cannot be fetched, stop. Do not use a similarly named fallback.
 
 ## Routing Rules
