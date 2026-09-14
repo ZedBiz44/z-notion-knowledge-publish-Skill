@@ -28,6 +28,17 @@ For ZedBiz Core Content Database work, read `references/canonical-content-master
 - Do not report completion while required fields are blank or the final parent is wrong.
 - When the calling workflow requires memory continuity, return the verified Notion URL so it can store a compact pointer through the active provider's approved procedure.
 
+## Verify Governed Z-Codes
+
+- Load `z-code-allocation` before publishing a record that requires a governed Z-Code.
+- Reserve through the central allocator. Never calculate, increment, copy, or reuse a code manually.
+- Write the complete Z-Code and its returned parts exactly as issued.
+- Set Record Title to the actual Notion page title and connect the record to exactly one matching Topic Registry row.
+- Treat Topic Name and Name-Key as topic-level fields maintained once through the allocator. Do not copy them into each record as editable duplicates.
+- Do not edit either Notion registry as a reverse-sync route. The allocator is authoritative and mirrors changes to Notion.
+- After publishing, read back the record, confirm the allocation with the final Notion URL and Record Title, and verify the Z-Code Registry row, Topic relation, and Topic Registry row.
+- If publication fails after reservation, mark the allocation failed. The issued code remains permanently retired from reuse.
+
 Notion is an operational publishing surface. The technical definition of this skill remains in its matching GitHub repository.
 
 ## Governance and Operational Records
