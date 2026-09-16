@@ -50,7 +50,7 @@ Always fetch the live Content-Master-Databases page before writing, because it c
 - Decide the destination database independently from Page-Type. `Research` may be the Page-Type while Tools, People, Business, Websites, or another subject Core remains the destination database.
 - A website used as evidence does not automatically belong in Websites. Use `People / Website` when analyzing how a person presents themselves, `People / Content` for general content ideas about that person, and `Ventures / Content` when the output exists to advance an established venture.
 - Use Websites when the web property itself is the entity being catalogued, managed, compared, or improved.
-- For generic research without definitive output criteria, find the owning entity's Brief and create it if absent. Brief is the foundational Page-Type under every Master Content Database.
+- For generic research without a clearly requested output, identify the owning entity and choose the Page-Type that matches the useful result. The requested deliverable selects Page-Type. Do not create a Brief merely because one is missing. Create or update a Brief only when the requested result is an overview, the durable-record gates pass, and publication is authorized.
 - If the main decision is software adoption, use Tools.
 - If the main decision is market fit, positioning, or offer structure, use Products, Offers, or Services.
 - If the item is a durable reusable business lesson, use Knowledge Library.
