@@ -9,6 +9,9 @@ Use before creating, moving, or materially updating a governed knowledge record 
 
 For ZedBiz Core Content Database work, read `references/canonical-content-master-databases.md`, `references/core-master-database-routing.md`, and `references/core-operating-properties.md` before writing.
 
+## ChatGPT and Codex
+Read [native Notion publishing](references/chatgpt-codex.md) for connector use, identity and unavailable-allocator handling. Draft-only requests do not authorize a Notion write.
+
 ## Publish Safely
 
 - Fetch the target database or data source and use its live schema, templates, property names, option values, and relations.
@@ -30,7 +33,7 @@ For ZedBiz Core Content Database work, read `references/canonical-content-master
 
 ## Verify Governed Z-Codes
 
-- Load `z-code-allocation` before publishing a record that requires a governed Z-Code.
+- Use the approved allocator workflow before publishing a record that requires a governed Z-Code. Load `z-code-allocation` when available; if the allocator cannot be called, follow the draft-only fallback in the native adapter or report the missing capability.
 - Reserve through the central allocator. Never calculate, increment, copy, or reuse a code manually.
 - Write the complete Z-Code and its returned parts exactly as issued.
 - Set Record Title to the actual Notion page title and connect the record to exactly one matching Topic Registry row.
