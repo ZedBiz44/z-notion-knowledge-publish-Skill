@@ -22,7 +22,7 @@ Read [native Notion publishing](references/chatgpt-codex.md) for connector use, 
 - Treat provider and local-memory recall as supporting context. Verify important claims and preserve useful provenance before publication.
 - Do not paste raw provider dumps, full memory files, or chat transcripts into a governed knowledge record. Publish a sanitized synthesis and link the authoritative source when available.
 - Use the approved title, identifier, required fields, sensitivity, ownership, status, source, and confidence rules from the implementation profile.
-- Resolve the calling agent's approved Agent Registry page before writing and set `Creator` to exactly that one relation. Do not use the integration account or infer Creator from `Primary-Agent` or `Agent-Relevance`.
+- On creation, resolve the approved Agent Registry entry for the accountable creator and set `Creator` to that one relation. Do not use the integration account or infer Creator from `Primary-Agent` or `Agent-Relevance`. On updates, preserve `Creator` unless correcting it is authorized. The top meta line identifies the latest editor.
 - Add a relation only after fetching the candidate and confirming it represents the intended person, business, tool, venture, or other record.
 - Limit concurrent mutations that touch the same database or related record package.
 - After a timeout, fetch live state before retrying.
@@ -31,16 +31,26 @@ Read [native Notion publishing](references/chatgpt-codex.md) for connector use, 
 - Do not report completion while required fields are blank or the final parent is wrong.
 - When the calling workflow requires memory continuity, return the verified Notion URL so it can store a compact pointer through the active provider's approved procedure.
 
+## Page-Name and Page Meta
+
+For ZedBiz Core Content Database work, use the naming and common page rules in [Z-Knowledge-Database-Record-SOP](https://app.notion.com/p/38ca3e33d58180319f0eeada4cf5d5fc).
+
+- Use Page-Name for the exact Notion page name. Set it using the approved Name-Key, Page-Type, and Descriptor. For allocator confirmation, pass the exact saved Page-Name through the current `--record-title` input.
+- Put one current meta line at the top of the page body using `Updated Date: YYYY-MM-DD | Agent: Name | Status: Current status`. Use the Alberta date and the agent or person who made the latest update. Match the Status property where one exists.
+- When the same person or agent updates the page again, update the date on their line and reflect any real status change. When the editor changes, move the previous line under Old Meta and retain the earlier history. Verify the current meta line and Page-Name after saving.
+
 ## Verify Governed Z-Codes
 
 - Use the approved allocator workflow before publishing a record that requires a governed Z-Code. Load `z-code-allocation` when available; if the allocator cannot be called, follow the draft-only fallback in the native adapter or report the missing capability.
-- Reserve through the central allocator. Never calculate, increment, copy, or reuse a code manually.
-- Write the complete Z-Code and its returned parts exactly as issued.
-- Set Record Title to the actual Notion page title and connect the record to exactly one matching Topic Registry row.
-- Treat Topic Name and Name-Key as topic-level fields maintained once through the allocator. Do not copy them into each record as editable duplicates.
-- Do not edit either Notion registry as a reverse-sync route. The allocator is authoritative and mirrors changes to Notion.
-- After publishing, read back the record, confirm the allocation with the final Notion URL and Record Title, and verify the Z-Code Registry row, Topic relation, and Topic Registry row.
-- If publication fails after reservation, mark the allocation failed. The issued code remains permanently retired from reuse.
+- Check the Name-Key and Knowledge-Lane under the primary Z-Knowledge-Key first. Then select the Topic-Name inside that lane. Request a new lane or topic only when the existing ones do not fit and the assignment authorizes it.
+- Reserve through the central allocator. Never calculate, increment, copy, or reuse a code manually. Use the complete Z-Code and its parts exactly as issued.
+- Keep the Page-Name unique and use the lane's Name-Key, the exact Page-Type, and a short Descriptor. On updates, verify the original Notion page and its existing fields before changing it.
+- Read back the saved page, then confirm the allocation with the final Notion URL and exact saved Page-Name in `--record-title`. The allocator mirrors it to the `Record-Title` field.
+- In [Z-Code-Registry](https://app.notion.com/p/89267d1e18f84f669269c900dc730b08), verify the Z-Code, original Notion URL, Page-Type and `Topic` relation.
+- In [Z-Code-Topic-Registry](https://app.notion.com/p/90ea3e33d58182f1993501fa6e50236f), verify the subject in `Topic-Identity`, the Topic-Identifier, and the `Knowledge-Lane-Record` relation. A legacy topic link does not verify a new allocation.
+- In [Z-Code-Knowledge-Lane-Registry](https://app.notion.com/p/37ba3e33d581833e8c2781d032f4c6e5), verify the Name-Key, Z-Knowledge-Key, Knowledge-Family, and Knowledge-Lane number. The Name-Key is maintained at lane level. The topic shows it through the linked lane.
+- The allocator maintains all three registry mirrors. If the mirror is pending, report verification as pending. For a controlled move, verify the old code resolves to the replacement and keep the original page link.
+- Mark an allocation failed only when the failure is known and no original page exists. After an uncertain write, read the original before trying again. Never recycle its code.
 
 Notion is an operational publishing surface. The technical definition of this skill remains in its matching GitHub repository.
 
