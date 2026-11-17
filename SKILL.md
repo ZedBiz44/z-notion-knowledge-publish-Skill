@@ -22,7 +22,7 @@ Read [native Notion publishing](references/chatgpt-codex.md) for connector use, 
 - Treat provider and local-memory recall as supporting context. Verify important claims and preserve useful provenance before publication.
 - Do not paste raw provider dumps, full memory files, or chat transcripts into a governed knowledge record. Publish a sanitized synthesis and link the authoritative source when available.
 - Use the approved title, identifier, required fields, sensitivity, ownership, status, source, and confidence rules from the implementation profile.
-- Resolve the calling agent's approved Agent Registry page before writing and set `Creator` to exactly that one relation. Do not use the integration account or infer Creator from `Primary-Agent` or `Agent-Relevance`.
+- On creation, resolve the approved Agent Registry entry for the accountable creator and set `Creator` to that one relation. On updates, preserve `Creator` unless correcting it is authorized. The top meta line identifies the latest editor.
 - Add a relation only after fetching the candidate and confirming it represents the intended person, business, tool, venture, or other record.
 - Limit concurrent mutations that touch the same database or related record package.
 - After a timeout, fetch live state before retrying.
@@ -30,6 +30,14 @@ Read [native Notion publishing](references/chatgpt-codex.md) for connector use, 
 - For Core Content records, verify that the final parent is an approved canonical data source and that `Creator` contains exactly one Agent Registry relation.
 - Do not report completion while required fields are blank or the final parent is wrong.
 - When the calling workflow requires memory continuity, return the verified Notion URL so it can store a compact pointer through the active provider's approved procedure.
+
+## Page-Name and Page Meta
+
+For ZedBiz Core Content Database work, use the naming and common page rules in [Z-Knowledge-Database-Record-SOP](https://app.notion.com/p/38ca3e33d58180319f0eeada4cf5d5fc).
+
+- Use Page-Name for the exact Notion page name. Set it using the approved Name-Key, Page-Type, and Descriptor. For allocator confirmation, pass the exact saved Page-Name through the current `--record-title` input.
+- Put one current meta line at the top of the page body using `Updated Date: YYYY-MM-DD | Agent: Name | Status: Current status`. Use the Alberta date and the agent or person who made the latest update. Match the Status property where one exists.
+- When the same person or agent updates the page again, update the date on their line and reflect any real status change. When the editor changes, move the previous line under Old Meta and retain the earlier history. Verify the current meta line and Page-Name after saving.
 
 ## Verify Governed Z-Codes
 
