@@ -46,6 +46,15 @@ Fetch the destination schema before writing. After a move, map the full title, s
 - Preserve source dates and author credit. Never invent a missing former editor or reconstruct a date without evidence. Report missing history if it cannot be recovered.
 - A specifically authorized label-only correction changes Date to Updated Date without changing the saved date, editor, status, source text or codes.
 
+## Page Icon
+
+- Pick an appropriate Page Icon from the Icon list (NOT from the Emoji list)
+  - Pick an appropriate color for the Icon
+    - All pages with the same [Name-Key] should use the same color for the Icon.
+  - For similar pages or even for all pages with the same [Name-Key] you can use the same Page icon.
+- Uploaded Page Icons are also allowed
+  - This may be something we do more of in the future.
+
 ## Final Saved-page Field Check
 
 - Fetch the saved original, not just the intended update or API acknowledgement. Confirm its original ID/URL and correct database.
@@ -53,6 +62,7 @@ Fetch the destination schema before writing. After a move, map the full title, s
 - Confirm exactly one original Creator and one Primary-Z-Knowledge. Secondary Z-Knowledge is optional, at most two, and must not repeat the primary. Some older schemas call the secondary field Z-Knowledge2.
 - Check Purpose, Business-Area, Knowledge-Use, Source, Status, Confidence and Sensitivity against the actual content and live options. Business-Area and Knowledge-Use normally have one or two useful relations each. Use approved defaults, not invented facts or new taxonomy rows.
 - Check Owner and Primary-Agent where present. Owner defaults to Jack Zenert; Primary-Agent defaults to Marsha unless specified otherwise or another agent's primary duties apply. Preserve supported existing assignments. Where only Z-Owner exists, use it. Where both Owner and Z-Owner exist, preserve values and report conflicting assignments rather than silently deleting or synchronizing fields.
+- Check the saved Page Icon as well as database fields. Confirm it is an appropriate Icon-list icon or an allowed uploaded icon, not an Emoji-list choice. Check its color against other pages with the same Name-Key. Reusing the same icon is allowed, not required. If the connector cannot inspect or set the required icon/color, report that check as incomplete with the exact page link; do not silently substitute an emoji or claim it passed. An omitted icon value is not proof that no icon exists.
 - Verify the current editor meta and preserved prior editor line with its replacement note. Meta Status must agree with the page Status.
 - Verify current Z-Code in the allocator and the Code -> Topic -> Knowledge-Lane registry chain. Check exact original URL, title, type, Topic-Identifier, Name-Key, family and lane range. Verify one Code Registry row and one topic mirror for the same scoped topic; code uniqueness and registry-row uniqueness are separate checks.
 - When replacing an old code, preserve the original Old-Z-Code field. Do not create redirects, old-code aliases, retired-code rows or another history database. Do not overwrite an earlier Old-Z-Code without instruction.
