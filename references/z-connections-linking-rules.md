@@ -11,6 +11,8 @@ Live database:
 
 Use this reference when a Notion publishing task needs to connect a new or updated record to related people, clients, prospects, videos, tools, offers, products, services, campaigns, marketing content, websites, research, files, templates, SOPs, ventures, Business-Area records, or knowledge-library records.
 
+Before writing, read `live-source-checks.md` and fetch the live Z-Connections schema. Verify each Ref relation's actual target against the current content index; a label is not proof. Do not link content through a relation that actually targets intake or a schema-template database. Report that mismatch for repair without repointing existing relations yourself.
+
 ## Direct Relations Versus Z-Connections
 Use Direct Relations for stable operational backbone links that need filtering, dashboards, rollups, or repeatable workflow behavior.
 
@@ -68,32 +70,14 @@ When creating a Z-Connection, fill these properties whenever the schema allows:
 - `Created Method`
 - `Created By`
 - `Created Date`
-- At least two `Ref: ...` relation properties, unless the connection is intentionally a one-record review note.
+- Two distinct original record endpoints across the appropriate live Ref relation fields. Two records in the same database may share one multi-value Ref field; count endpoint records, not property names. Check live relation limits before writing.
 
 ## Property Rules
-Use `Connection Strength` values this way:
-- `Primary` - the connection is central to understanding the record.
-- `Supporting` - the connection is useful but not the main point.
-- `Reference` - the connection is helpful context or background.
 
-Use `Status` values this way:
-- `Suggested` - agent-created or inferred link that has not been reviewed.
-- `Active` - useful, evidence-backed, or human-reviewed link.
-- `Needs Review` - useful but uncertain, stale, or missing stronger evidence.
-- `Archived` - old or low-value link kept for history instead of deleted.
-
-Use `Evidence Confidence` values this way:
-- `High` - direct source, clear evidence, or human-confirmed.
-- `Medium` - reasonable evidence but some interpretation involved.
-- `Low` - weak evidence, agent inference, or useful lead that needs review.
-
-Use `Created Method` values this way:
-- `Manual` - created by a human or under explicit human instruction.
-- `Agent Suggested` - inferred by an agent and not yet verified.
-- `Agent Verified` - created by an agent from clear evidence or after explicit verification.
-- `Imported` - created from batch import, migration, or structured extraction.
-
-Agents should default to `Status = Suggested` and `Created Method = Agent Suggested` unless the source evidence is strong.
+- Read the actual current options and property descriptions for Connection Type, Connection Strength, Status, Evidence Confidence, Created Method and Source Type from the live schema and owning guidance.
+- Do not use a copied option catalogue or invent a select value. Explain the connection using source-supported context and the current field definitions.
+- Distinguish an agent suggestion from a verified or human-reviewed relationship. Use the existing live option that expresses that state; do not claim review or verification that did not happen.
+- If required semantics or relation targets cannot be confirmed, report the exact gap rather than changing schema or creating an alternative record.
 
 ## Naming Pattern
 Use a plain action-oriented title:
