@@ -7,41 +7,24 @@ Live source of truth:
 - Canonical data-source allowlist: `canonical-content-master-databases.md`
 - Blueprint reference: https://app.notion.com/p/389a3e33d581803fa0c8f77b4f211b99
 
-Always fetch the live Content-Master-Databases page before writing, because it contains the current database and data-source links. Then confirm the selected `collection://` ID is present in `canonical-content-master-databases.md`.
+Always fetch the live Content-Master-Databases page before writing, because it contains the current database and data-source links. Then apply the live destination checks in `canonical-content-master-databases.md`; the current index supplies the approved data-source IDs.
 
 ## Destination Identity
 
-- Route by the exact canonical data-source ID, not by database name alone.
+- Route by the exact current data-source ID resolved from the live index, not by database name alone.
 - Reject titles or ancestor paths containing `bu-`, `backup`, or `Backup-Temp`, case-insensitively.
 - Reject the known backup parent `cc7a3e33-d581-82bb-9eea-8150d531f945`.
-- If a search result has the right name but a non-canonical data-source ID, do not write to it.
+- If a search result has the right name but a different ID from the live index's target, do not write to it.
 - Scope Z-Knowledge record and duplicate searches to the approved canonical Z-Knowledge data sources. Do not treat workspace-wide search results as records to update.
 - If the canonical target cannot be fetched, stop. Do not use a similarly named fallback.
 
-## Routing Rules
+## Read Current Definitions
 
-- Z-Knowledge-Key-Folders: controlled top-level ZedBiz knowledge areas and Z-Knowledge-Keys. Finished content uses exactly one Primary-Z-Knowledge and zero to two secondary keys; do not repeat the primary.
-- Business-Area: master taxonomy, business folder structure, ownership, review cycles, and Drive-folder context.
-- Knowledge-Use: controlled ZedBiz action-use taxonomy that answers what ZedBiz will do with the information, such as Resource, Idea, Affiliate, Partnership, Info-Marketing, Lead-Source, Personal-Learning, Content-Creation, Tool-Integration, Competitive-Intel, Client-Success, or Case-Study.
-- Knowledge Library: durable business knowledge, strategy notes, SOP-like reference material, frameworks, decisions, lessons learned, and summaries.
-- Ventures: active business projects, campaigns, rollouts, venture ideas, strategic initiatives, and new business directions.
-- People: creators, experts, partners, influencers, vendors, media contacts, competitors as individuals, and other relationship-based records.
-- Business: companies and operating businesses, including active, paused, past, or strategic client businesses. Use client properties and Z-Knowledge values inside the Business record; there is no separate Clients Core Master Database.
-- Prospect businesses belong in Business, with prospect classification and the appropriate Z-Knowledge-Key; do not treat the zz-Blank schema template as a Prospects content database.
-- Offers: packages, bundles, promises, price logic, funnel strategy, and sales offers.
-- Products: productized offers, digital products, templates, courses, info products, and build/adopt/recommend product decisions.
-- Services: services ZedBiz sells, improves, packages, retires, compares, or recommends.
-- Marketing Content: content themes, ad ideas, lead magnets, posts, emails, scripts, articles, and reusable message assets.
-- Campaigns: coordinated marketing initiatives, launches, awareness drives, lead-generation campaigns, and nurture plans.
-- Marketing Ideas: rough ideas, opportunity scouting, agent-generated ideas, and items not yet approved for the operating brain.
-- External Files: PDFs, documents, spreadsheets, screenshots, exports, Drive files, templates, media assets, and other file references.
-- SOPs: repeatable procedures, automations, agent workflows, checklists, operating playbooks, and tested recurring tasks.
-- Templates: reusable structures, checklists, document frameworks, prompt structures, client deliverable shells, and internal execution templates.
-- Marketing Swipes: external marketing examples, emails, posts, ads, headlines, sales pages, CTAs, and persuasion examples.
-- Tools: software, SaaS, plugins, AI tools, WordPress themes, CRM systems, automation platforms, reporting tools, and technical resources.
-- Research: a research project, study, investigation, comparison, or cross-topic evidence package that is itself the durable subject and does not belong to a more specific Core.
-- Websites: ZedBiz, client, directory, funnel, landing-page, portfolio, and info-site web properties.
-- Videos: YouTube, social clips, course videos, client explainers, ads, webinars, tutorials, interviews, and training videos.
+- Read `live-source-checks.md` and fetch the current index, candidate database descriptions and relevant key definitions.
+- The owning entity or initiative selects the content database; the requested deliverable selects Page-Type; the source medium is evidence.
+- Resolve Business-Area and Knowledge-Use from their current relation-target databases and definitions. Examples are not allowed-value lists.
+- Prospect businesses belong in the current Business content database; do not treat an old Prospects label on a template relation as proof of a working content database.
+- Use the actual current database titles and IDs. Do not maintain a parallel list of database names, purposes or taxonomy values in this reference.
 
 ## Tie Breakers
 
@@ -56,7 +39,7 @@ Always fetch the live Content-Master-Databases page before writing, because it c
 - If the item is a durable reusable business lesson, use Knowledge Library.
 - If the item is an early idea, use Marketing Ideas until it is validated.
 - Use Research only when the investigation itself is the reusable record, spans subjects, or no more specific Core clearly owns it.
-- If the item is a file outside Notion, use External Files and link the permanent storage location.
+- If the item is a file outside Notion, use the current External-Info destination when appropriate and link the permanent storage location.
 - If the item is a person connected to marketing, partnership, reputation, or influence, use People.
 - If a page already exists in the wrong location, move it into the correct Core Master Database rather than creating a duplicate.
 
