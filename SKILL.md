@@ -49,7 +49,7 @@ For ZedBiz Core Content Database work, use the naming and common page rules in [
 - In [Z-Code-Registry](https://app.notion.com/p/89267d1e18f84f669269c900dc730b08), verify the Z-Code, original Notion URL, Page-Type and `Topic` relation.
 - In [Z-Code-Topic-Registry](https://app.notion.com/p/90ea3e33d58182f1993501fa6e50236f), verify the subject in `Topic-Identity`, the Topic-Identifier, and the `Knowledge-Lane-Record` relation. A legacy topic link does not verify a new allocation.
 - In [Z-Code-Knowledge-Lane-Registry](https://app.notion.com/p/37ba3e33d581833e8c2781d032f4c6e5), verify the Name-Key, Z-Knowledge-Key, Knowledge-Family, and Knowledge-Lane number. The Name-Key is maintained at lane level. The topic shows it through the linked lane.
-- The allocator maintains all three registry mirrors. If the mirror is pending, report verification as pending. For a controlled move, verify the old code resolves to the replacement and keep the original page link.
+- The allocator maintains all three registry mirrors. If the mirror is pending, report verification as pending. Before replacing a code, save it in the original page’s `Old-Z-Code` field and keep the original page link. Preserve an existing earlier Old-Z-Code value and report any difference. Verify the current code and all three current registry links. Do not create old-code aliases, redirects, or retired-code registry rows. Keep Old-Z-Code until Jack authorizes clearing it after memory updates.
 - Mark an allocation failed only when the failure is known and no original page exists. After an uncertain write, read the original before trying again. Never recycle its code.
 
 Notion is an operational publishing surface. The technical definition of this skill remains in its matching GitHub repository.
