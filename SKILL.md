@@ -7,7 +7,7 @@ description: Create, move, or materially update verified knowledge records in No
 
 Use before creating, moving, or materially updating a governed knowledge record in Notion.
 
-For ZedBiz Core Content Database work, read `references/canonical-content-master-databases.md`, `references/core-master-database-routing.md`, and `references/core-operating-properties.md` before writing. For reviews, migrations, merges or batch work, also read `references/record-review-and-completion.md`.
+For ZedBiz Core Content Database work, read `references/live-source-checks.md`, `references/canonical-content-master-databases.md`, `references/core-master-database-routing.md`, and `references/core-operating-properties.md` before writing. For reviews, migrations, merges or batch work, also read `references/record-review-and-completion.md`.
 
 ## ChatGPT and Codex
 Read [native Notion publishing](references/chatgpt-codex.md) for connector use, identity and unavailable-allocator handling. Draft-only requests do not authorize a Notion write.
@@ -15,7 +15,7 @@ Read [native Notion publishing](references/chatgpt-codex.md) for connector use, 
 ## Publish Safely
 
 - Fetch the target database or data source and use its live schema, templates, property names, option values, and relations.
-- For ZedBiz Core Content Database writes, use only the canonical data-source IDs in `references/canonical-content-master-databases.md`. A matching name is not proof of identity.
+- For ZedBiz Core Content Database writes, resolve the current approved data-source IDs from the live Content-Master-Databases index using `references/canonical-content-master-databases.md`. A matching name is not proof of identity.
 - Reject any destination whose title or ancestor path contains `bu-`, `backup`, or `Backup-Temp`, or whose ancestor path includes the known backup parent. Never fall back to a similarly named database.
 - For ZedBiz Core Content Database work, search only the approved canonical Z-Knowledge data sources. Fetch plausible matches and confirm the same subject and purpose; a similar title alone is not proof.
 - Preserve original source bodies when preservation is required; create a derivative for a synthesis or rewrite.
