@@ -1,109 +1,14 @@
-# Research Template Rules
+# Use the Current Research or Brief Template
 
-Use this reference when drafting or evaluating the body of a ZedBiz research page.
+Read `live-source-checks.md` instead of using a copied template body or section order.
 
-Live source of truth:
-- Research-Template-Guide: https://app.notion.com/p/388a3e33d581803591dbc4d92ee53055
-- Page/Research-Templates index: https://app.notion.com/p/383a3e33d581808cab86f2971570ad3d
-
-Research pages should help Jack and the ZedBiz team make faster, better business decisions. A good page is a decision aid, not a fact pile.
-
-## Core Questions
-
-Answer these near the top:
-
-- What is this?
-- Why does it matter to ZedBiz?
-- Should ZedBiz use it, test it, watch it, model it, improve it, avoid it, nurture it, or research deeper?
-- What is the biggest opportunity?
-- What is the biggest risk?
-- How confident is the evidence?
-- What is the next practical action?
-
-## Standard Order
-
-Use this order when the page type allows it:
-
-- Purpose
-- Decision Brief
-- Research Header
-- Quick Scan
-- Basic Identity / Profile
-- Business Relevance To ZedBiz
-- Key Findings
-- Risks, Unknowns, And Verification Gaps
-- Strategic Fit
-- Recommendation
-- Next Action
-- Sources And Verification
-- Optional Deep Dive Sections
-- Notes
-
-Keep section names consistent. Adjust properties inside sections to fit the page type.
-
-## Research Depth
-
-- Compact Page Research: use for low-risk or fast-capture items such as single marketing swipes, external files, quick research notes, simple templates, short videos, and lightweight content references.
-- Standard Page Research: use for normal operating pages such as offers, services, marketing content, products, websites, prospects, people, tools, projects, and reusable templates.
-- Deep Page Research: use when the page may affect money, delivery capacity, client reputation, data, legal/privacy exposure, or a major ZedBiz direction.
-
-## Decision Brief
-
-Make the Decision Brief short enough to understand in less than one minute. Include:
-
-- One-sentence summary
-- Verdict
-- Why it matters to ZedBiz
-- Main opportunity
-- Main risk
-- Evidence confidence
-- Recommended next action
-
-## Research Header
-
-Use these properties when useful:
-
-- Research depth: Quick Scan / Standard Review / Deep Diligence
-- Research status: Draft / Needs Verification / Review / Complete / Watchlist
-- Reviewed on
-- Researcher
-- Verdict
-- Strategic fit: High / Medium / Low
-- Main opportunity
-- Main risk
-- Evidence confidence: High / Medium / Low
-- Verification gaps
-- Next action
-- Owner
-- Review date
-
-## Source And Verification Rules
-
-- Use primary sources first: official websites, docs, pricing pages, policies, profiles, YouTube pages, public company pages, CRM notes, discovery notes, call notes, and official help articles.
-- Use secondary sources second: reviews, articles, interviews, podcasts, directories, community posts, and third-party summaries.
-- Mark anything unverified instead of filling gaps with assumptions.
-- Add a checked date for volatile information such as pricing, feature availability, follower counts, reviews, integrations, AI capabilities, client details, lead details, and website performance.
-- Separate public proof from self-claimed proof when reviewing people, vendors, agencies, products, or marketers.
-- Do not infer video visuals, retention, comments, CTAs, or first-three-second behavior unless the video was actually reviewed.
-
-## Evergreen Rules
-
-- Keep reusable templates evergreen.
-- Use placeholders instead of dated examples.
-- Put current facts, screenshots, and dated findings in completed research pages, not reusable templates.
-- Require Reviewed on, Checked on, Evidence confidence, and Review date properties when the information can age.
-- Use ZedBiz, Jack, client, or campaign wording instead of locking the template to one temporary project.
-- Keep examples linked separately instead of embedding time-sensitive data in templates.
-
-## Done Criteria
-
-A research page is complete when it has:
-
-- A clear verdict
-- A clear reason the item matters or does not matter
-- Enough source evidence to trust the decision
-- Gaps marked honestly
-- A practical next action
-- An owner and review date
-
-If these are missing, keep the page in Draft or Needs Verification.
+- Fetch [Z-Knowledge-Templates](https://app.notion.com/p/383a3e33d581808cab86f2971570ad3d), then fetch the actual template appropriate to the requested deliverable and subject. Do not assume index access means the template was read.
+- Fetch [Content-Brief-Template-SOP](https://app.notion.com/p/388a3e33d581803591dbc4d92ee53055) for Brief content guidance and research depth. Its exact page title is Content-Brief-Template-SOP; do not call it Research-Template-Guide.
+- Fetch [Z-Knowledge-Database-Record-SOP](https://app.notion.com/p/38ca3e33d58180319f0eeada4cf5d5fc) for current naming, lane/topic identity, primary/secondary filing, Creator, meta, icons and completion rules.
+- The requested deliverable selects Page-Type. Research as a method does not automatically mean Brief, and a Brief template does not change the content database.
+- Follow the selected live template's content structure and proportionate research depth. Do not store a duplicate fixed order, depth catalogue or research-status list in this skill.
+- Preserve useful source text, dates and attribution. Do not copy a template author's identity or example values into the new record's Creator/meta.
+- Use current live schema options for database Status, Source and other selects. Body-level research headings or suggested template labels are not automatically valid database options or permission to create new fields.
+- Keep evidence quality, uncertainty, volatile-claim dates and practical next action clear, using the actual source guidance and assignment.
+- If an older template requires a new Name-Key for every page, old Z-Knowledge-Core filing, obsolete field names or a different identity model, follow the current Record SOP and live schema and report the exact conflict. Do not silently rewrite the source template or transfer its obsolete rule into the new record.
+- Report unavailable template content and unread material honestly. Do not substitute this skill for the live document after a failed lookup.
