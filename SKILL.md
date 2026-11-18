@@ -40,6 +40,8 @@ For ZedBiz Core Content Database work, use the naming and common page rules in [
 - Put one current meta line at the top of the page body using `Updated Date: YYYY-MM-DD | Agent: Name | Status: Current status`. Use the Alberta date and the agent or person who made the latest update. Match the Status property where one exists.
 - When the same person or agent updates the page again, update the date on their line and reflect any real status change. When the editor changes, preserve the previous complete meta line immediately below the new current line under Old Meta, followed by `Replaced by: CURRENT EDITOR on YYYY-MM-DD`. Retain earlier history, newest handoff first. Never overwrite another editor's identity or invent missing history. A label-only correction preserves its original date, editor and status. Verify both lines after saving.
 
+- Set and verify the Page Icon using the live SOP's Page Icon rules, reproduced in `references/record-review-and-completion.md`. Use the Icon list, not the Emoji list; keep icon color consistent across pages with the same Name-Key. Uploaded Page Icons are allowed. Include the icon in the final saved-page check.
+
 ## Verify Governed Z-Codes
 
 - Use the approved allocator workflow before publishing a record that requires a governed Z-Code. Load `z-code-allocation` when available; if the allocator cannot be called, follow the draft-only fallback in the native adapter or report the missing capability.
