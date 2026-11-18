@@ -1,0 +1,85 @@
+# Record Review and Completion
+
+Use for Z-Knowledge reviews, migrations, consolidation and final saved-page checks. Read the live Z-Knowledge-Database-Record-SOP before applying naming or filing rules. Review-only assignments authorize findings, not source changes.
+
+## Identity and Naming
+
+- Keep the chosen original page ID and URL. A new Z-Code does not require a new page. Choose the survivor before merging; ask only if that choice is unresolved.
+- Find the primary Z-Knowledge-Key, then the lane by Name-Key, then the Topic-Name inside that lane. A different topic does not require a new Name-Key or a database move.
+- Verify the exact lane Name-Key prefix and exact Page-Type in `[Name-Key]-[Page-Type]-[Descriptor]`. Aim for 3-8 hyphen-separated words; Descriptor is preferably 1-3 words, maximum four. Shorten filler in the Descriptor first. A preferred title length does not authorize shortening the lane's Name-Key.
+- Check exact Page-Name uniqueness. A similar title alone does not establish a duplicate. Describe a saved course or example accurately instead of presenting it as tested software.
+- For an approved correction, coordinate original and registry updates through the supported allocator controls. Keep the current Z-Code for a Page-Name-only change. Read current state when resuming so another person's completed work is not replayed.
+
+## Subject-name Fields
+
+Page-Name is the full document title. Each separate field below stores the lane's exact Name-Key, not Topic-Name, a Descriptor or the full document title. These labels are database-specific names for the same kind of information. Do not infer a lane from the label: Video-Name can contain Canva when that video belongs to the Canva lane.
+
+- People: Person-Name.
+- Business: Business-Name.
+- Tools: Tool-Name.
+- Ventures: Venture-Name.
+- Knowledge-Library: Knowledge-Name.
+- Websites: Website-Name.
+- Campaigns: Campaign-Name.
+- Services: Service-Name.
+- Products: Product-Name.
+- Guides-Courses: Guide-Course-Name.
+- Offers: Offer-Name.
+- Marketing-Content: Marketing-Content-Name.
+- Marketing-Ideas: Marketing-Idea-Name.
+- SOPs: SOP-Name.
+- Templates: Template-Name.
+- External-Info: External-Info-Name.
+- Research: Research-Name.
+- Videos: Video-Name.
+- Quick-Captures-Land-Here: Capture-Name when known; intake does not require finished-record allocation.
+- zz-Blank: Name-Key is a template property; do not create working records here.
+
+Fetch the destination schema before writing. After a move, map the full title, subject-name and knowledge relations to the destination's actual properties and verify the same original URL. Fill the subject-name from the verified lane, never by guessing from an old title. A schema-template record remains a template and is not subject to working-record completion requirements.
+
+## Creator and Editor Meta
+
+- Preserve the original Creator relation, including on moves, renames and merges. An updating agent identifies themselves in meta, not in Creator.
+- The first body line is `Updated Date: YYYY-MM-DD | Agent: CURRENT EDITOR | Status: CURRENT STATUS`.
+- If the editor changes, put the previous full date/agent/status line immediately below under Old Meta, adding `Replaced by: CURRENT EDITOR on YYYY-MM-DD`. Keep earlier handoffs, most recent first.
+- If the same editor updates again, update their current date and any genuine status change; do not add a duplicate history line.
+- Preserve source dates and author credit. Never invent a missing former editor or reconstruct a date without evidence. Report missing history if it cannot be recovered.
+- A specifically authorized label-only correction changes Date to Updated Date without changing the saved date, editor, status, source text or codes.
+
+## Final Saved-page Field Check
+
+- Fetch the saved original, not just the intended update or API acknowledgement. Confirm its original ID/URL and correct database.
+- Check exact Page-Name, Page-Type and subject-name against the approved lane, purpose and deliverable. Do not silently rename anything outside the assignment.
+- Confirm exactly one original Creator and one Primary-Z-Knowledge. Secondary Z-Knowledge is optional, at most two, and must not repeat the primary. Some older schemas call the secondary field Z-Knowledge2.
+- Check Purpose, Business-Area, Knowledge-Use, Source, Status, Confidence and Sensitivity against the actual content and live options. Business-Area and Knowledge-Use normally have one or two useful relations each. Use approved defaults, not invented facts or new taxonomy rows.
+- Check Owner and Primary-Agent where present. Owner defaults to Jack Zenert; Primary-Agent defaults to Marsha unless specified otherwise or another agent's primary duties apply. Preserve supported existing assignments. Where only Z-Owner exists, use it. Where both Owner and Z-Owner exist, preserve values and report conflicting assignments rather than silently deleting or synchronizing fields.
+- Verify the current editor meta and preserved prior editor line with its replacement note. Meta Status must agree with the page Status.
+- Verify current Z-Code in the allocator and the Code -> Topic -> Knowledge-Lane registry chain. Check exact original URL, title, type, Topic-Identifier, Name-Key, family and lane range. Verify one Code Registry row and one topic mirror for the same scoped topic; code uniqueness and registry-row uniqueness are separate checks.
+- When replacing an old code, preserve the original Old-Z-Code field. Do not create redirects, old-code aliases, retired-code rows or another history database. Do not overwrite an earlier Old-Z-Code without instruction.
+- Optional fields may stay blank when unknown or irrelevant, including prices, affiliate details, Website, Source-Link, People and other entity relations. Add useful supported relations after fetching their targets. Do not make up facts to fill every cell.
+- Report a required missing value as `PAGE LINK: FIELD is missing; REASON; WHO can resolve it`. A missing original Creator needs identification, not automatic substitution of the editor. A missing taxonomy option needs authorized taxonomy review.
+- Report code checks and whole-page completion separately. A successful code update does not mean all fields or source claims are verified. Do not execute purchases, installations, campaigns or procedures merely because the source describes them.
+
+## Complete Searches and Readback
+
+- Establish the expected count or ID set. Fetch every queried source schema. Collect explicit LIMIT queries using stable ORDER BY and successive OFFSET windows, then reconcile with a separate COUNT. has_more=false on a limited SQL query does not prove full coverage.
+- Before allocating for a blank Z-Code field, check the original URL in the Code Registry and allocator. Avoid duplicate allocation after an incomplete write.
+- Use bounded parameterized queries for known codes or IDs. Retain repeated rows until uniqueness is checked; do not deduplicate them in memory first. Reconcile partitions if a broad query disagrees with the expected set.
+- Distinguish active, archived, trashed, pending and intentionally excluded originals. Concurrent changes can make a count stale; state when the inventory was checked and do not call unfinished work an error.
+- Keep codes, exact titles, original URLs, parents and relation IDs strict. Ordinary rich-text readback can format a URL as a Markdown link; compare display meaning and destination before rewriting an unchanged value.
+- After an uncertain write, fetch the exact original before retrying. On conflicting mirrors, report the exact rows to Edith or Marsha and stop affected allocation writes. Do not repair registries manually.
+
+## Merges and Source Preservation
+
+- Read every source and the selected existing survivor. Move useful unique information, attribution and source links into that survivor. Preserve its original Creator, page ID and URL. Do not create a third replacement page without authorization.
+- Read back the survivor and compare coverage against every source before removing any extra copy. Preserve unique historical provenance while distinguishing it from current facts.
+- Apply the action actually authorized. Status=Archived keeps the page in the database; Notion Trash removes it recoverably. Neither means permanent erasure. Do not require separate CSV exports, recovery copies or another backup database as routine standing instructions.
+- For an authorized coded-copy deletion, put the exact extra original in Trash and use the supported delete-record control as Edith or Marsha. Verify the extra allocation and Code Registry row are gone and the kept page/code still work. Old complete codes belong only in the Old-Z-Code field for migration tracking, not permanent redirect records.
+- Change only authorized fields. Relation-only cleanup does not authorize changing Creator, source body, classifications, ownership or meta. Preserve prior values through the existing task record when needed to resume an uncertain operation; do not create extra tracking systems by default.
+
+## Source Coverage and Lessons
+
+- Large DOCX byte size does not prove text is inaccessible. Extract its main-body XML when appropriate and state which paragraphs/chunks were read. Main-body text review does not establish that images, layout, comments, headers or linked sources were inspected.
+- Separate historical plans, current verified behavior, proposals and unresolved questions. Preserve user wording on a requested transfer; propose improvements separately rather than deleting or rewording content without permission.
+- Report exact page links, issue counts, what was changed, what remains and the responsible person. Label counts by database, stage and scope; targeted memory searches are not an exhaustive provider audit.
+- Record reusable user corrections through the available governed skill-improvement workflow. Identify the local proposal or shared source changed, its validation and installation status. Local learned skills are not automatically published to GitHub or installed for the team.
