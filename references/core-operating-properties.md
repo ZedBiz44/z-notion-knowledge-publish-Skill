@@ -6,20 +6,20 @@ Live source of truth:
 - Core-Master-Databases: https://app.notion.com/p/38ca3e33d58181dd98e4fb8ab31ce3c3
 - Blueprint reference: https://app.notion.com/p/389a3e33d581803fa0c8f77b4f211b99
 
-Always fetch the live target data source before writing. Use the exact property names and existing option values Notion provides.
+Read `live-source-checks.md` and fetch the live target data source before writing. Use its exact property names, existing options and actual relation targets. Read the current related registry rows and definitions; this reference does not enumerate their contents.
 
 ## Shared Database Properties
 
 - Primary-Z-Knowledge: required relation to Z-Knowledge-Key-Folders, exactly one main Z-Knowledge-Key selected from current definitions.
 - Z-Knowledge: optional secondary keys, zero to two, never repeating the primary. Fetch the live schema; an older database may still call the secondary field Z-Knowledge2. Never require a secondary merely to avoid a blank.
 - Creator: exactly one relation to the original accountable creator in Agent Registry. Preserve that relation on updates, renames, moves and merges. An editor is not a new Creator. On creation resolve the actual original creator; if an imported record's creator is unknown, report that gap rather than guessing. The editor identifies themselves in the top meta line. Never infer Creator from the integration account, Primary-Agent or Agent-Relevance.
-- Business-Area: practical business context from the Business-Area database. Use Marketing as the default only when no specific area fits. If a specific area fits, remove Marketing and choose up to two values. See "Business-Area values" below.
-- Knowledge-Use: ZedBiz action-use property from the Knowledge-Use database. It answers, "What will we do with this information?" Choose up to two specific values from the live Knowledge-Use database. See "Knowledge-Use values" below.
+- Business-Area: required relation to the live Business-Area registry. Select by the current row definitions and page subject; do not apply a copied category list or an unconditional remove-Marketing rule. See Business-Area lookup below.
+- Knowledge-Use: required relation to the live Knowledge-Use registry. Select by its current definitions of what ZedBiz will do with the information. See Knowledge-Use lookup below.
 - Purpose: one plain-language sentence describing what the record is and why it exists.
-- Status: use an existing option such as Not Started, Draft, Active, Reference, In Progress, Blocked, Done, Parked, Needs Review, or Archived.
-- Source: origin such as Notion, Google Drive, Evernote, Zoho WorkDrive, Asana, Email, Web, Transcript, or Agent-Generated.
-- Confidence: High, Medium, or Low, based on verification strength.
-- Sensitivity: Public, Internal, Client Confidential, Sensitive, or Do Not Share. Use Internal as the default unless the record clearly requires another value.
+- Status: select the appropriate existing option from the destination's live schema and keep meta aligned with it.
+- Source: choose the evidence origin using an existing live option; do not treat an example list as exhaustive.
+- Confidence: choose an existing live option based on verification strength and the current SOP.
+- Sensitivity: follow the current SOP and live schema; use its approved default where appropriate.
 - Page-Name: exact unique title in the live SOP format `[Name-Key]-[Page-Type]-[Descriptor]`. Aim for 3-8 hyphen-separated words and a 1-3-word Descriptor, maximum four. Keep the exact Page-Type even when the database also suggests the type; do not shorten a lane identity without authorization.
 - Subject-name field: the exact lane Name-Key in the database-specific field listed in `record-review-and-completion.md`. It is separate from Page-Name and Topic-Name.
 - Owner: Jack Zenert unless specified otherwise. Where only Z-Owner exists, use that field. If both exist, preserve existing ownership, report conflicts and do not silently invent a synchronization or delete a property.
@@ -56,51 +56,19 @@ Before finalizing a row, fetch it and confirm Creator contains exactly one Agent
 
 If a required relation or select option is missing from live Notion, do not invent it. Stop before finalizing the row and report the missing value needed for Jack's review. Do not add new rows to Core Master Databases unless Jack explicitly approved a master-taxonomy change.
 
-## Knowledge-Use Values
+## Knowledge-Use Lookup
 
-Knowledge-Use is very specific to ZedBiz needs. It answers: "What will we do with this information?"
+- Fetch [Knowledge-Use](https://app.notion.com/p/c3ea466b273b40129305435f2fffc7d5) through the destination's actual relation target.
+- Read the current rows, definitions and selected-row guidance. This registry answers what ZedBiz will do with the information.
+- Choose relevant existing records using their returned IDs. Do not infer meanings from a similar old label, recreate renamed records or use a retired default.
+- If no current record fits, report the classification gap for authorized review. Do not add master rows as part of ordinary publishing.
 
-Choose up to two values:
+## Business-Area Lookup
 
-- Idea: new and interesting.
-- Affiliate: promote and generate revenue.
-- Partnership: do a project together.
-- Info-Marketing: create a digital product about it.
-- Non-Profit: assist them in some way.
-- Testing: can assist in test and trials.
-- Review: good source for reviewing my products.
-- Referral: good source for getting referrals.
-- Community: connected to a group of people.
-- Lead-Source: can find new prospects with this.
-- Personal-Learning: content that is valuable to learn for me and/or my team.
-- Content-Creation: use as source material for new content.
-- Vendor-Supplier: relevant for property, equipment, or business tools sourcing.
-- SOP-Process: can be copied and improved.
-- Tool-Integration: that ZedBiz can potentially use.
-- Competitive-Intel: research related directly to ZedBiz.
-- Client-Success: directly helps improve results for existing clients.
-- Case-Study: could become proof, story, or example.
-
-## Business-Area Values
-
-Business-Area is a relation to the Business-Area database; verify the actual live property type. Use Marketing as the default if nothing else fits. If any specific value fits, remove Marketing and choose up to two values:
-
-- Marketing: default general marketing/business context.
-- AI: AI-related items including OpenClaw, Hermes, ChatGPT, Codex, Manus, and related agent systems.
-- GHL: everything GoHighLevel.
-- WordPress: WordPress core, plugins, themes, and related website work.
-- SEO-AEO: search engines and AI answers.
-- Ads: paid ads in search and social.
-- Content: anything related to content creation.
-- CRM: anything related to client management.
-- Automation: marketing automation.
-- Client-Ops: managing and assisting clients.
-- Sales: sales-related information.
-- Directories: business directories including SmartDirectoryAI.
-- Local: local marketing concepts and businesses.
-- IM: internet marketing.
-- Niche: niche-related businesses.
-- Ag: agriculture-related businesses.
+- Fetch [Business-Area](https://app.notion.com/p/6950046c97a44d3585094a249ef6677d) through the destination's actual relation target.
+- Read the current Description, Purpose and selected-row body guidance. Choose the areas that describe the page's actual business subject.
+- Follow explicit inclusion, exclusion and combination rules in the live definitions and current SOP. Do not discard a relevant category because an older copied summary says to remove it.
+- Use only live relation choices. If a required choice or governing rule is unclear, report it instead of inventing a value or silently changing a master definition.
 
 ## Property Discipline
 
@@ -116,18 +84,4 @@ Business-Area is a relation to the Business-Area database; verify the actual liv
 
 ## Memory And Wiki Alignment
 
-Use these properties when they exist and fit the record:
-
-- Page Type
-- Created By
-- Created At
-- Last Reviewed At
-- Last Edited Time
-- Business-Area
-- Confidence
-- Sensitivity
-- Knowledge-Use
-- Source Links
-
-These properties help Notion stay human-readable while remaining useful to agents and memory/wiki-style systems.
-
+Use the actual live properties and the active implementation profile for review dates, provenance and memory/wiki links. Do not create properties from an old spelling list or treat source-author fields as replacements for the original Creator relation.
