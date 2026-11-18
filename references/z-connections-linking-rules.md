@@ -11,7 +11,7 @@ Live database:
 
 Use this reference when a Notion publishing task needs to connect a new or updated record to related people, clients, prospects, videos, tools, offers, products, services, campaigns, marketing content, websites, research, files, templates, SOPs, ventures, Business-Area records, or knowledge-library records.
 
-Before writing, read `live-source-checks.md` and fetch the live Z-Connections schema. Verify each Ref relation's actual target against the current content index; a label is not proof. Do not link content through a relation that actually targets intake or a schema-template database. Report that mismatch for repair without repointing existing relations yourself.
+Before writing, read `live-source-checks.md` and fetch the live Z-Connections schema. Verify each Ref relation's actual target against the current content index; a label is not proof. If a label says one thing but its target is intake or a schema template, report the discrepancy. Use only endpoints whose actual database and role match the authorized connection; do not repoint or rename existing relations yourself.
 
 ## Direct Relations Versus Z-Connections
 Use Direct Relations for stable operational backbone links that need filtering, dashboards, rollups, or repeatable workflow behavior.
@@ -70,7 +70,7 @@ When creating a Z-Connection, fill these properties whenever the schema allows:
 - `Created Method`
 - `Created By`
 - `Created Date`
-- Two distinct original record endpoints across the appropriate live Ref relation fields. Two records in the same database may share one multi-value Ref field; count endpoint records, not property names. Check live relation limits before writing.
+- At least two distinct original record endpoints across the appropriate live Ref relation fields. Two records in the same database may share one multi-value Ref field; count endpoint records, not property names. Check live relation limits before writing.
 
 ## Property Rules
 
