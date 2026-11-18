@@ -42,6 +42,10 @@ For ZedBiz Core Content Database work, use the naming and common page rules in [
 
 - Set and verify the Page Icon using the live SOP's Page Icon rules, reproduced in `references/record-review-and-completion.md`. Use the Icon list, not the Emoji list; keep icon color consistent across pages with the same Name-Key. Uploaded Page Icons are allowed. Include the icon in the final saved-page check.
 
+## Authorized Outside-agent Handoff
+
+- Mary, GrokBots and other outside agents explicitly authorized to create Z-Knowledge entries may save them without allocator access. Follow `references/record-review-and-completion.md` under Outside-agent Handoff. Leave a new entry's Z-Code truly blank, complete other supported fields, and return the exact page link for Edith's nightly review. Preserve codes on existing pages. This exception does not authorize invented codes, registry edits or a completed-allocation claim. Ordinary allocator-capable agents continue using the normal allocation workflow.
+
 ## Verify Governed Z-Codes
 
 - Use the approved allocator workflow before publishing a record that requires a governed Z-Code. Load `z-code-allocation` when available; if the allocator cannot be called, follow the draft-only fallback in the native adapter or report the missing capability.
