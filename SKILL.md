@@ -7,7 +7,7 @@ description: Create, move, or materially update verified knowledge records in No
 
 Use before creating, moving, or materially updating a governed knowledge record in Notion.
 
-For ZedBiz Core Content Database work, read `references/canonical-content-master-databases.md`, `references/core-master-database-routing.md`, and `references/core-operating-properties.md` before writing.
+For ZedBiz Core Content Database work, read `references/canonical-content-master-databases.md`, `references/core-master-database-routing.md`, and `references/core-operating-properties.md` before writing. For reviews, migrations, merges or batch work, also read `references/record-review-and-completion.md`.
 
 ## ChatGPT and Codex
 Read [native Notion publishing](references/chatgpt-codex.md) for connector use, identity and unavailable-allocator handling. Draft-only requests do not authorize a Notion write.
@@ -28,16 +28,17 @@ Read [native Notion publishing](references/chatgpt-codex.md) for connector use, 
 - After a timeout, fetch live state before retrying.
 - Fetch every changed page and verify its parent, title, type, required properties, identifier, content, and relevant links.
 - For Core Content records, verify that the final parent is an approved canonical data source and that `Creator` contains exactly one Agent Registry relation.
-- Do not report completion while required fields are blank or the final parent is wrong.
+- Do not report completion while required fields are blank or the final parent is wrong. Read the saved page and apply the final field check in `references/record-review-and-completion.md`; report exact missing fields and page links instead of calling a code-only pass a finished page.
 - When the calling workflow requires memory continuity, return the verified Notion URL so it can store a compact pointer through the active provider's approved procedure.
 
 ## Page-Name and Page Meta
 
 For ZedBiz Core Content Database work, use the naming and common page rules in [Z-Knowledge-Database-Record-SOP](https://app.notion.com/p/38ca3e33d58180319f0eeada4cf5d5fc).
 
+- Keep `Page-Name` as the full document title. The separate database-specific subject field, such as `Person-Name`, `Business-Name`, `Tool-Name` or `Video-Name`, stores the lane's exact Name-Key, not the full title or Topic-Name. Verify its live name and the linked lane before filling it. See the field map in `references/record-review-and-completion.md`.
 - Use Page-Name for the exact Notion page name. Set it using the approved Name-Key, Page-Type, and Descriptor. For allocator confirmation, pass the exact saved Page-Name through the current `--record-title` input.
 - Put one current meta line at the top of the page body using `Updated Date: YYYY-MM-DD | Agent: Name | Status: Current status`. Use the Alberta date and the agent or person who made the latest update. Match the Status property where one exists.
-- When the same person or agent updates the page again, update the date on their line and reflect any real status change. When the editor changes, move the previous line under Old Meta and retain the earlier history. Verify the current meta line and Page-Name after saving.
+- When the same person or agent updates the page again, update the date on their line and reflect any real status change. When the editor changes, preserve the previous complete meta line immediately below the new current line under Old Meta, followed by `Replaced by: CURRENT EDITOR on YYYY-MM-DD`. Retain earlier history, newest handoff first. Never overwrite another editor's identity or invent missing history. A label-only correction preserves its original date, editor and status. Verify both lines after saving.
 
 ## Verify Governed Z-Codes
 
@@ -59,3 +60,4 @@ Notion is an operational publishing surface. The technical definition of this sk
 ## Governance and Operational Records
 
 The authoritative technical copy and current deployment evidence are maintained in the [ZedBiz source repository](https://github.com/ZedBiz44/z-notion-knowledge-publish-Skill). Keep implementation, security and rollback, validation, and pilot records in its `docs/` directory. Those operational records are not runtime instructions and are excluded from the generated package.
+
