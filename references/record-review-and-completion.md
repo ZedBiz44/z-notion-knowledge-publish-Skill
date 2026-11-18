@@ -1,6 +1,6 @@
 # Record Review and Completion
 
-Use for Z-Knowledge reviews, migrations, consolidation and final saved-page checks. Read the live Z-Knowledge-Database-Record-SOP before applying naming or filing rules. Review-only assignments authorize findings, not source changes.
+Use for Z-Knowledge reviews, migrations, consolidation and final saved-page checks. Read `live-source-checks.md` and the live Z-Knowledge-Database-Record-SOP before applying naming or filing rules. Review-only assignments authorize findings, not source changes.
 
 ## Identity and Naming
 
@@ -71,7 +71,7 @@ Fetch the destination schema before writing. After a move, map the full title, s
 - Fetch the saved original, not just the intended update or API acknowledgement. Confirm its original ID/URL and correct database.
 - Check exact Page-Name, Page-Type and subject-name against the approved lane, purpose and deliverable. Do not silently rename anything outside the assignment.
 - Confirm exactly one original Creator and one Primary-Z-Knowledge. Secondary Z-Knowledge is optional, at most two, and must not repeat the primary. Some older schemas call the secondary field Z-Knowledge2.
-- Check Purpose, Business-Area, Knowledge-Use, Source, Status, Confidence and Sensitivity against the actual content and live options. Business-Area and Knowledge-Use normally have one or two useful relations each. Use approved defaults, not invented facts or new taxonomy rows.
+- Check Purpose, Business-Area, Knowledge-Use, Source, Status, Confidence and Sensitivity against the actual content and live options. Read the current Business-Area and Knowledge-Use records and definitions, including inclusion, exclusion and combination guidance; use the actual selected relation IDs. Do not substitute a copied values list, fixed row count or unconditional fallback. Use approved defaults only when they exist and still apply.
 - Check Owner and Primary-Agent where present. Owner defaults to Jack Zenert; Primary-Agent defaults to Marsha unless specified otherwise or another agent's primary duties apply. Preserve supported existing assignments. Where only Z-Owner exists, use it. Where both Owner and Z-Owner exist, preserve values and report conflicting assignments rather than silently deleting or synchronizing fields.
 - Check the saved Page Icon as well as database fields. Confirm it is an appropriate Icon-list icon or an allowed uploaded icon, not an Emoji-list choice. Check its color against other pages with the same Name-Key. Reusing the same icon is allowed, not required. If the connector cannot inspect or set the required icon/color, report that check as incomplete with the exact page link; do not silently substitute an emoji or claim it passed. An omitted icon value is not proof that no icon exists.
 - Verify the current editor meta and preserved prior editor line with its replacement note. Meta Status must agree with the page Status.
