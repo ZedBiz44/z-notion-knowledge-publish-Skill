@@ -20,14 +20,14 @@ Always fetch the live Content-Master-Databases page before writing, because it c
 
 ## Routing Rules
 
-- Z-Knowledge-Core: top-level ZedBiz knowledge areas and folder codes.
+- Z-Knowledge-Key-Folders: controlled top-level ZedBiz knowledge areas and Z-Knowledge-Keys. Finished content uses exactly one Primary-Z-Knowledge and zero to two secondary keys; do not repeat the primary.
 - Business-Area: master taxonomy, business folder structure, ownership, review cycles, and Drive-folder context.
 - Knowledge-Use: controlled ZedBiz action-use taxonomy that answers what ZedBiz will do with the information, such as Resource, Idea, Affiliate, Partnership, Info-Marketing, Lead-Source, Personal-Learning, Content-Creation, Tool-Integration, Competitive-Intel, Client-Success, or Case-Study.
 - Knowledge Library: durable business knowledge, strategy notes, SOP-like reference material, frameworks, decisions, lessons learned, and summaries.
 - Ventures: active business projects, campaigns, rollouts, venture ideas, strategic initiatives, and new business directions.
 - People: creators, experts, partners, influencers, vendors, media contacts, competitors as individuals, and other relationship-based records.
 - Business: companies and operating businesses, including active, paused, past, or strategic client businesses. Use client properties and Z-Knowledge values inside the Business record; there is no separate Clients Core Master Database.
-- Prospects: leads, referrals, sales opportunities, discovery notes, proposals, and follow-up context.
+- Prospect businesses belong in Business, with prospect classification and the appropriate Z-Knowledge-Key; do not treat the zz-Blank schema template as a Prospects content database.
 - Offers: packages, bundles, promises, price logic, funnel strategy, and sales offers.
 - Products: productized offers, digital products, templates, courses, info products, and build/adopt/recommend product decisions.
 - Services: services ZedBiz sells, improves, packages, retires, compares, or recommends.
@@ -63,4 +63,5 @@ Always fetch the live Content-Master-Databases page before writing, because it c
 ## Verification
 
 Before writing, state the source examined, requested purpose, owning entity or initiative, destination database, and Page-Type separately. Confirm the destination is justified by ownership and intended use. After creating or moving a record, fetch the final page and confirm the ancestor path shows the intended Core Master database or data source. A folder page, index page, Page-Type, source type, or related property is not enough.
+
 
