@@ -55,6 +55,17 @@ Fetch the destination schema before writing. After a move, map the full title, s
 - Uploaded Page Icons are also allowed
   - This may be something we do more of in the future.
 
+## Outside-agent Handoff
+
+- Jack explicitly permits outside agents without allocator access, including Mary and GrokBots, to create authorized entries in the correct working content database. This is a narrow exception to the required-code-before-publication gate. Do not require a separate staging database or duplicate page.
+- Fetch the live SOP and destination schema; search for an existing record. Follow normal naming, routing, source, Creator, meta, required-field and Page Icon rules.
+- Leave a new entry's Z-Code truly blank. Do not use Pending, N/A, invented numbers or copied codes. Preserve Z-Code and Old-Z-Code on existing entries. Do not edit any registry.
+- Reuse a verified lane Name-Key and Topic-Name when they fit. Propose new names under Z-Code-Updates when needed; allocate no numbers. Populate the database-specific subject-name field with the verified or clearly proposed Name-Key.
+- Read the saved original back. Return its exact Page-Name, URL, proposed lane/topic where relevant and any unresolved fields or icon limitation. Clearly distinguish a saved entry awaiting Edith from a completed code allocation.
+- Edith's nightly review checks the original URL for an existing allocation before allocating. It verifies the lane and topic, code and all three registry links, and other required fields. A blank property alone is not permission to allocate another code.
+- This exception does not let allocator-capable agents bypass their ordinary allocation workflow. It does not authorize changing master taxonomies, deleting duplicates, fabricating an original Creator or claiming unverified facts.
+- Nightly quality work may fill clear, supported missing values under SOP defaults. Preserve original Creator and source content. Flag ambiguous names, classification changes, merges, deletions and old nonblank-code migration; do not perform them as an unattended cleanup.
+
 ## Final Saved-page Field Check
 
 - Fetch the saved original, not just the intended update or API acknowledgement. Confirm its original ID/URL and correct database.
@@ -64,7 +75,7 @@ Fetch the destination schema before writing. After a move, map the full title, s
 - Check Owner and Primary-Agent where present. Owner defaults to Jack Zenert; Primary-Agent defaults to Marsha unless specified otherwise or another agent's primary duties apply. Preserve supported existing assignments. Where only Z-Owner exists, use it. Where both Owner and Z-Owner exist, preserve values and report conflicting assignments rather than silently deleting or synchronizing fields.
 - Check the saved Page Icon as well as database fields. Confirm it is an appropriate Icon-list icon or an allowed uploaded icon, not an Emoji-list choice. Check its color against other pages with the same Name-Key. Reusing the same icon is allowed, not required. If the connector cannot inspect or set the required icon/color, report that check as incomplete with the exact page link; do not silently substitute an emoji or claim it passed. An omitted icon value is not proof that no icon exists.
 - Verify the current editor meta and preserved prior editor line with its replacement note. Meta Status must agree with the page Status.
-- Verify current Z-Code in the allocator and the Code -> Topic -> Knowledge-Lane registry chain. Check exact original URL, title, type, Topic-Identifier, Name-Key, family and lane range. Verify one Code Registry row and one topic mirror for the same scoped topic; code uniqueness and registry-row uniqueness are separate checks.
+- For an authorized outside-agent handoff, record that the Z-Code check remains unfinished and is assigned to Edith; do not treat the permitted blank as a failed publication or claim full allocation completion. For ordinary completed entries, verify current Z-Code in the allocator and the Code -> Topic -> Knowledge-Lane registry chain. Check exact original URL, title, type, Topic-Identifier, Name-Key, family and lane range. Verify one Code Registry row and one topic mirror for the same scoped topic; code uniqueness and registry-row uniqueness are separate checks.
 - When replacing an old code, preserve the original Old-Z-Code field. Do not create redirects, old-code aliases, retired-code rows or another history database. Do not overwrite an earlier Old-Z-Code without instruction.
 - Optional fields may stay blank when unknown or irrelevant, including prices, affiliate details, Website, Source-Link, People and other entity relations. Add useful supported relations after fetching their targets. Do not make up facts to fill every cell.
 - Report a required missing value as `PAGE LINK: FIELD is missing; REASON; WHO can resolve it`. A missing original Creator needs identification, not automatic substitution of the editor. A missing taxonomy option needs authorized taxonomy review.
