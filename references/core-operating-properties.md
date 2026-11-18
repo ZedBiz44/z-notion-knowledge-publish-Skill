@@ -10,8 +10,9 @@ Always fetch the live target data source before writing. Use the exact property 
 
 ## Shared Database Properties
 
-- Z-Knowledge: required routing value from the Z-Knowledge-Core master database. Use the live database options and choose the best matching folder code or knowledge area such as Z1AM, Z1ZC, ZMMS, ZVIM, ZVTR, or ZZZR.
-- Creator: required linked relation to Agent Registry. Resolve the calling agent's approved Agent Registry page before writing and select exactly that one relation. Do not type creator names into free-text fields, use the connected integration user, or infer Creator from Primary-Agent or Agent-Relevance.
+- Primary-Z-Knowledge: required relation to Z-Knowledge-Key-Folders, exactly one main Z-Knowledge-Key selected from current definitions.
+- Z-Knowledge: optional secondary keys, zero to two, never repeating the primary. Fetch the live schema; an older database may still call the secondary field Z-Knowledge2. Never require a secondary merely to avoid a blank.
+- Creator: exactly one relation to the original accountable creator in Agent Registry. Preserve that relation on updates, renames, moves and merges. An editor is not a new Creator. On creation resolve the actual original creator; if an imported record's creator is unknown, report that gap rather than guessing. The editor identifies themselves in the top meta line. Never infer Creator from the integration account, Primary-Agent or Agent-Relevance.
 - Business-Area: practical business context from the Business-Area database. Use Marketing as the default only when no specific area fits. If a specific area fits, remove Marketing and choose up to two values. See "Business-Area values" below.
 - Knowledge-Use: ZedBiz action-use property from the Knowledge-Use database. It answers, "What will we do with this information?" Choose up to two specific values from the live Knowledge-Use database. See "Knowledge-Use values" below.
 - Purpose: one plain-language sentence describing what the record is and why it exists.
@@ -19,8 +20,10 @@ Always fetch the live target data source before writing. Use the exact property 
 - Source: origin such as Notion, Google Drive, Evernote, Zoho WorkDrive, Asana, Email, Web, Transcript, or Agent-Generated.
 - Confidence: High, Medium, or Low, based on verification strength.
 - Sensitivity: Public, Internal, Client Confidential, Sensitive, or Do Not Share. Use Internal as the default unless the record clearly requires another value.
-- Name: clear 3-8 word title. Avoid redundant labels already implied by the database, such as "Tool Research" inside Tools.
-- Primary Agent: the one AI agent most directly responsible or affected, when the relation exists and evidence supports the choice.
+- Page-Name: exact unique title in the live SOP format `[Name-Key]-[Page-Type]-[Descriptor]`. Aim for 3-8 hyphen-separated words and a 1-3-word Descriptor, maximum four. Keep the exact Page-Type even when the database also suggests the type; do not shorten a lane identity without authorization.
+- Subject-name field: the exact lane Name-Key in the database-specific field listed in `record-review-and-completion.md`. It is separate from Page-Name and Topic-Name.
+- Owner: Jack Zenert unless specified otherwise. Where only Z-Owner exists, use that field. If both exist, preserve existing ownership, report conflicts and do not silently invent a synchronization or delete a property.
+- Primary-Agent: Marsha unless specified otherwise or the work falls directly under another agent's primary duties. Resolve the actual Agent Registry relation; do not change Creator to match it.
 - Agent Relevance: all AI agents meaningfully connected to the record.
 - Primary VA: the main VA responsible or affected, when clear.
 - VA Relevance: all VAs who may need the record, when clear.
@@ -34,7 +37,10 @@ Always fetch the live target data source before writing. Use the exact property 
 
 These properties are strictly required whenever they exist on the target Core Content Database:
 
-- Z-Knowledge
+- Page-Name
+- Page-Type
+- Z-Code
+- Primary-Z-Knowledge
 - Creator
 - Business-Area
 - Knowledge-Use
@@ -77,7 +83,7 @@ Choose up to two values:
 
 ## Business-Area Values
 
-Business-Area is a multi-select from the Business-Area database. Use Marketing as the default if nothing else fits. If any specific value fits, remove Marketing and choose up to two values:
+Business-Area is a relation to the Business-Area database; verify the actual live property type. Use Marketing as the default if nothing else fits. If any specific value fits, remove Marketing and choose up to two values:
 
 - Marketing: default general marketing/business context.
 - AI: AI-related items including OpenClaw, Hermes, ChatGPT, Codex, Manus, and related agent systems.
@@ -102,7 +108,8 @@ Business-Area is a multi-select from the Business-Area database. Use Marketing a
 - Put the actual research, reasoning, evidence, and decision narrative in the page body.
 - Do not invent property names, option values, relation targets, database IDs, or Core Master rows.
 - Leave unsupported properties blank and mention the gap in the completion report.
-- Never leave `Z-Knowledge` blank on a Core Content Database row when that property exists. If no existing value fits, stop before finalizing and report the missing option/value needed for Jack's review.
+- Never leave Primary-Z-Knowledge blank on a completed governed record. Secondary Z-Knowledge may be empty. If no approved primary fits, report the exact gap; do not invent a key.
+- Check Owner and Primary-Agent where present, using the SOP defaults above. Run the saved-page field check in `record-review-and-completion.md` before reporting completion.
 - Fill Business-Area and Knowledge-Use when those properties exist. Use the defaults only when no specific value fits.
 - Use relations when the page naturally connects to other core records, such as clients, offers, campaigns, tools, SOPs, websites, videos, or research.
 - Avoid property bloat. If a property will rarely be filtered, sorted, grouped, assigned, or reviewed, keep it in the page body.
@@ -123,3 +130,4 @@ Use these properties when they exist and fit the record:
 - Source Links
 
 These properties help Notion stay human-readable while remaining useful to agents and memory/wiki-style systems.
+
