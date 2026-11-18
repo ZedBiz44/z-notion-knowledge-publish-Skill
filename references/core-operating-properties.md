@@ -39,7 +39,7 @@ These properties are strictly required whenever they exist on the target Core Co
 
 - Page-Name
 - Page-Type
-- Z-Code
+- Z-Code, except for Jack-authorized outside-agent entries awaiting Edith's allocation review. In that handoff only, leave it truly blank and report the page as awaiting code assignment.
 - Primary-Z-Knowledge
 - Creator
 - Business-Area
