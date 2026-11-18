@@ -25,13 +25,15 @@ The database name is not proof of identity. Search may return a duplicated datab
 - Offers: `collection://6341bb3d-7418-4de6-90df-0bd2e2ef631d`
 - Campaigns: `collection://dc9a8e65-31a9-461f-8e85-82321bc06731`
 - Marketing-Ideas: `collection://5dfbb7ed-0d56-47fe-ac72-81786e0aa4f5`
-- Marketing-Swipes: `collection://cf9da23e-8817-4c26-ae51-73e1e727e456`
+- Quick-Captures-Land-Here: `collection://cf9da23e-8817-4c26-ae51-73e1e727e456` (intake only; follow its live intake SOP, not finished-record requirements)
 - Marketing-Content: `collection://eb5078d6-8c64-46d4-897e-c13ad4d47d2c`
 - Websites: `collection://069cce24-4063-425d-af51-b88c362fe788`
 - Videos: `collection://6552cc88-c642-4d8f-99a9-81f81d022615`
 - Research: `collection://92c48a76-aba2-49e6-b5a8-e8e2ce0765e4`
 - External-Info: `collection://de497ed8-d9dc-4e23-bbe1-1f30f16d3890`
-- Prospects placeholder: `collection://fb7165fb-ef89-44df-affa-7090dba41d26`
+- zz-Blank template: `collection://fb7165fb-ef89-44df-affa-7090dba41d26` (schema template only; never file working records here)
+
+Marketing Swipes is not listed as a working target in the current Content-Master-Databases links. Do not use Quick Capture as a substitute or infer a destination ID from an old label.
 
 ## Destination Gate
 
@@ -55,7 +57,8 @@ After any create or move:
 
 The connected Notion integration user is not the creator identity for Z-Knowledge.
 
-- Resolve the calling agent's approved Agent Registry page before writing.
-- Set `Creator` to exactly that one relation in the create or update call.
-- Do not infer Creator from `Primary-Agent`, `Agent-Relevance`, or the integration account.
-- If the calling agent has no approved Agent Registry record, stop and request that record instead of publishing anonymously.
+- Preserve the original Creator on an update, move, rename or merge. Do not replace it with the current editor.
+- On creation, resolve the original accountable creator and set exactly one approved Agent Registry relation.
+- Identify the latest editor in the current top meta line and preserve the previous editor's full line with a replacement note.
+- Do not infer Creator from Primary-Agent, Agent-Relevance or the integration account. If the original creator is unknown, report the exact gap rather than substituting the caller.
+
