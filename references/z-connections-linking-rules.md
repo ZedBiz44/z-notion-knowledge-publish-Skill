@@ -35,7 +35,7 @@ Good Z-Connections examples:
 
 ## Swipe Authors and Subject Links
 
-Use the existing People relation for a swipe's author and the appropriate direct subject relations for ordinary entity links. Do not create a Z-Connection just to tag an author. Three or more distinct entries about a verified subject trigger the subject-record workflow in [quick-swipes.md](quick-swipes.md). Neither a direct relation nor a Z-Connection makes a source swipe require a code; Quick Swipes codes remain optional.
+Use the existing People relation for a swipe's author and the appropriate direct subject relations for ordinary entity links. Do not create a Z-Connection just to tag an author. Three or more distinct entries about a verified subject trigger the subject-record workflow in [quick-swipes.md](quick-swipes.md). Neither a direct relation nor a Z-Connection makes a source swipe require a code; Quick-Swipes codes remain optional.
 
 ## Creation Decision Test
 Create a Z-Connection only when all of these are true:
