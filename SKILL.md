@@ -7,7 +7,7 @@ description: Create, move, or materially update verified knowledge records in No
 
 Use before creating, moving, or materially updating a governed knowledge record in Notion.
 
-For Quick Swipes, also read [Quick Swipes and promotion](references/quick-swipes.md) before applying code or finished-record checks.
+For Quick-Swipes, also read [Quick-Swipes and promotion](references/quick-swipes.md) before applying code or finished-record checks.
 
 For ZedBiz Core Content Database work, read `references/live-source-checks.md`, `references/canonical-content-master-databases.md`, `references/core-master-database-routing.md`, and `references/core-operating-properties.md` before writing. For reviews, migrations, merges or batch work, also read `references/record-review-and-completion.md`.
 
@@ -44,18 +44,18 @@ For ZedBiz Core Content Database work, use the naming and common page rules in [
 
 - Set and verify the Page Icon using the live SOP's Page Icon rules, reproduced in `references/record-review-and-completion.md`. Use the Icon list, not the Emoji list; keep icon color consistent across pages with the same Name-Key. Uploaded Page Icons are allowed. Include the icon in the final saved-page check.
 
-## Quick Swipes and Shared Fields
+## Quick-Swipes and Shared Fields
 
-- Quick Swipes codes are optional indefinitely. A saved uncoded swipe is valid and does not await Edith. Preserve existing codes; do not allocate, reserve, delete codes or edit registries as routine swipe filing.
+- Quick-Swipes codes are optional indefinitely. A saved uncoded swipe is valid and does not await Edith. Preserve existing codes; do not allocate, reserve, delete codes or edit registries as routine swipe filing.
 - Description states what the subject/item is; Purpose states why ZedBiz saved or created it. Description remains optional unless a later approved rule makes it required; do not backfill historical blanks automatically.
 - Body order is current meta, Old Meta when required, Subject identifying and defining the item, then useful content. Preserve prior editor history.
 - Fetch live options. The working content statuses are Review, Active, Reference, Monitor, Move and Archive; a status change does not move a page. Do not apply these options to unrelated controlled reference databases.
 - Read live Knowledge-Use and Business-Area definitions and select one to three useful values for each by content angle. Keep these limits separate from one Primary-Z-Knowledge and at most two optional secondary keys.
-- Apply the linked Quick Swipes rules for subject-record creation, collection copies, moves and source preservation. Creating a substantive record outside Quick Swipes invokes the normal governed-code or outside-agent workflow.
+- Apply the linked Quick-Swipes rules for subject-record creation, collection copies, moves and source preservation. Creating a substantive record outside Quick-Swipes invokes the normal governed-code or outside-agent workflow.
 
 ## Authorized Outside-agent Handoff
 
-- For substantive records outside Quick Swipes, Mary, GrokBots and other outside agents explicitly authorized to create Z-Knowledge entries may save them without allocator access. Follow `references/record-review-and-completion.md` under Outside-agent Handoff. Leave a new entry's Z-Code truly blank, complete other supported fields, and return the exact page link for Edith's nightly review. Preserve codes on existing pages. This exception does not authorize invented codes, registry edits or a completed-allocation claim. Ordinary allocator-capable agents continue using the normal allocation workflow.
+- For substantive records outside Quick-Swipes, Mary, GrokBots and other outside agents explicitly authorized to create Z-Knowledge entries may save them without allocator access. Follow `references/record-review-and-completion.md` under Outside-agent Handoff. Leave a new entry's Z-Code truly blank, complete other supported fields, and return the exact page link for Edith's nightly review. Preserve codes on existing pages. This exception does not authorize invented codes, registry edits or a completed-allocation claim. Ordinary allocator-capable agents continue using the normal allocation workflow.
 
 ## Verify Governed Z-Codes
 
