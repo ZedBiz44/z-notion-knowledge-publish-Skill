@@ -15,8 +15,9 @@ Read `live-source-checks.md` and fetch the live target data source before writin
 - Creator: exactly one relation to the original accountable creator in Agent Registry. Preserve that relation on updates, renames, moves and merges. An editor is not a new Creator. On creation resolve the actual original creator; if an imported record's creator is unknown, report that gap rather than guessing. The editor identifies themselves in the top meta line. Never infer Creator from the integration account, Primary-Agent or Agent-Relevance.
 - Business-Area: required relation to the live Business-Area registry. Select by the current row definitions and page subject; do not apply a copied category list or an unconditional remove-Marketing rule. See Business-Area lookup below.
 - Knowledge-Use: required relation to the live Knowledge-Use registry. Select by its current definitions of what ZedBiz will do with the information. See Knowledge-Use lookup below.
-- Purpose: one plain-language sentence describing what the record is and why it exists.
-- Status: select the appropriate existing option from the destination's live schema and keep meta aligned with it.
+- Description: optional factual summary of what the subject or item is. Its presence in the schema does not make historical blanks errors; do not backfill without authorization.
+- Purpose: one plain-language sentence explaining why ZedBiz saved or created the record and how it will be used.
+- Status: select from the destination's live schema and keep meta aligned. Working content options are Review, Active, Reference, Monitor, Move and Archive. Do not copy this set into controlled reference databases or treat Move as an executed relocation.
 - Source: choose the evidence origin using an existing live option; do not treat an example list as exhaustive.
 - Confidence: choose an existing live option based on verification strength and the current SOP.
 - Sensitivity: follow the current SOP and live schema; use its approved default where appropriate.
@@ -35,11 +36,11 @@ Read `live-source-checks.md` and fetch the live target data source before writin
 
 ## Required Shared Properties
 
-These properties are strictly required whenever they exist on the target Core Content Database:
+For substantive records outside Quick Swipes, these properties are required whenever they exist on the target Core Content Database. For Quick Swipes, read [quick-swipes.md](quick-swipes.md): retain its existing non-code requirements, but no code, numeric lane/topic allocation or Edith code handoff is required. Description is not added to the required list.
 
 - Page-Name
 - Page-Type
-- Z-Code, except for Jack-authorized outside-agent entries awaiting Edith's allocation review. In that handoff only, leave it truly blank and report the page as awaiting code assignment.
+- Z-Code for substantive records outside Quick Swipes, except for Jack-authorized outside-agent handoffs awaiting Edith. Leave those truly blank and report allocation as outstanding. Quick Swipes may remain uncoded indefinitely; preserve existing codes.
 - Primary-Z-Knowledge
 - Creator
 - Business-Area
@@ -60,14 +61,14 @@ If a required relation or select option is missing from live Notion, do not inve
 
 - Fetch [Knowledge-Use](https://app.notion.com/p/c3ea466b273b40129305435f2fffc7d5) through the destination's actual relation target.
 - Read the current rows, definitions and selected-row guidance. This registry answers what ZedBiz will do with the information.
-- Choose relevant existing records using their returned IDs. Do not infer meanings from a similar old label, recreate renamed records or use a retired default.
+- Select one to three useful existing records by content angle using their returned IDs; do not apply the secondary-filing-key limit to Knowledge-Use. Do not infer meanings from a similar old label, recreate renamed records or use a retired default.
 - If no current record fits, report the classification gap for authorized review. Do not add master rows as part of ordinary publishing.
 
 ## Business-Area Lookup
 
 - Fetch [Business-Area](https://app.notion.com/p/6950046c97a44d3585094a249ef6677d) through the destination's actual relation target.
 - Read the current Description, Purpose and selected-row body guidance. Choose the areas that describe the page's actual business subject.
-- Follow explicit inclusion, exclusion and combination rules in the live definitions and current SOP. Do not discard a relevant category because an older copied summary says to remove it.
+- Select one to three useful Business-Area records by content angle. Follow explicit inclusion, exclusion and combination rules in the live definitions and current SOP. Do not discard a relevant category because an older copied summary says to remove it.
 - Use only live relation choices. If a required choice or governing rule is unclear, report it instead of inventing a value or silently changing a master definition.
 
 ## Property Discipline
