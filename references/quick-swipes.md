@@ -1,6 +1,6 @@
-# Quick Swipes and Substantive Records
+# Quick-Swipes and Substantive Records
 
-Read the current [Z-Knowledge-Database-Record-SOP](https://app.notion.com/p/38ca3e33d58180319f0eeada4cf5d5fc) and [Content-Master-Databases](https://app.notion.com/p/38ca3e33d58181dd98e4fb8ab31ce3c3). Resolve the current Quick Swipes data source by its approved link and role, not a remembered display label.
+Read the current [Z-Knowledge-Database-Record-SOP](https://app.notion.com/p/38ca3e33d58180319f0eeada4cf5d5fc) and [Content-Master-Databases](https://app.notion.com/p/38ca3e33d58181dd98e4fb8ab31ce3c3). Resolve the current Quick-Swipes data source by its approved link and role, not a remembered display label.
 
 ## Optional Codes
 
@@ -28,13 +28,13 @@ Read the current [Z-Knowledge-Database-Record-SOP](https://app.notion.com/p/38ca
 - Count distinct source entries, not duplicate imports. If facts or identity are insufficient, report the gap and preserve the captures; do not manufacture a placeholder.
 - Use the appropriate direct subject/author relation. Create Z-Connections only for a useful relationship needing explanation.
 - For Knowledge-Library collections, copy authorized useful material with source-entry links; preserve the original captures. Do not append the same source twice.
-- The new substantive entity or collection page outside Quick Swipes needs its own complete code. An authorized outside agent without allocator access may save it with code truly blank for Edith's normal review.
+- The new substantive entity or collection page outside Quick-Swipes needs its own complete code. An authorized outside agent without allocator access may save it with code truly blank for Edith's normal review.
 - Allocate to the resulting page, not each copied prompt or paragraph. Linking or copying does not require codes on source swipes.
 
 ## Moves and Edith's Review
 
 - Move a source original only when that move is authorized. Map title, subject-name and relations to the live destination schema and preserve its original URL, Creator, source content and valid existing code.
-- Once outside Quick Swipes, apply the destination's normal governed-code requirement. Reconcile any existing allocation before requesting another.
-- Edith excludes the verified Quick Swipes data source from missing-code allocation and includes substantive Primary/Secondary records, including entity records and collections. Exclusion is based on source identity, not changing names.
+- Once outside Quick-Swipes, apply the destination's normal governed-code requirement. Reconcile any existing allocation before requesting another.
+- Edith excludes the verified Quick-Swipes data source from missing-code allocation and includes substantive Primary/Secondary records, including entity records and collections. Exclusion is based on source identity, not changing names.
 - A page awaiting Edith is a saved substantive record with allocation unfinished; it is different from a complete-without-code Quick Swipe.
 - Do not change database names, schema, taxonomy, schedules, permissions or agent installations as part of routine filing.
