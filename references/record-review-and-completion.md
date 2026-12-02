@@ -2,6 +2,10 @@
 
 Use for Z-Knowledge reviews, migrations, consolidation and final saved-page checks. Read `live-source-checks.md` and the live Z-Knowledge-Database-Record-SOP before applying naming or filing rules. Review-only assignments authorize findings, not source changes.
 
+## Quick Swipes Boundary
+
+Read [quick-swipes.md](quick-swipes.md) before reviewing captures, subject links, collections or promotions. Quick Swipes codes are optional indefinitely; do not mark an uncoded swipe incomplete or awaiting Edith. Preserve existing codes. The lane/topic/code checks below apply to substantive records outside that destination. Description is optional and historical blanks do not authorize backfill.
+
 ## Identity and Naming
 
 - Keep the chosen original page ID and URL. A new Z-Code does not require a new page. Choose the survivor before merging; ask only if that choice is unresolved.
@@ -32,7 +36,7 @@ Page-Name is the full document title. Each separate field below stores the lane'
 - External-Info: External-Info-Name.
 - Research: Research-Name.
 - Videos: Video-Name.
-- Quick-Captures-Land-Here: Capture-Name when known; intake does not require finished-record allocation.
+- Quick Swipes (resolve the current source from the live index): Capture-Name when known; no numeric lane/topic allocation or finished-record code is required.
 - zz-Blank: Name-Key is a template property; do not create working records here.
 
 Fetch the destination schema before writing. After a move, map the full title, subject-name and knowledge relations to the destination's actual properties and verify the same original URL. Fill the subject-name from the verified lane, never by guessing from an old title. A schema-template record remains a template and is not subject to working-record completion requirements.
@@ -57,6 +61,8 @@ Fetch the destination schema before writing. After a move, map the full title, s
 
 ## Outside-agent Handoff
 
+This handoff is for substantive records outside Quick Swipes. Do not put ordinary uncoded swipes into Edith's queue.
+
 - Jack explicitly permits outside agents without allocator access, including Mary and GrokBots, to create authorized entries in the correct working content database. This is a narrow exception to the required-code-before-publication gate. Do not require a separate staging database or duplicate page.
 - Fetch the live SOP and destination schema; search for an existing record. Follow normal naming, routing, source, Creator, meta, required-field and Page Icon rules.
 - Leave a new entry's Z-Code truly blank. Do not use Pending, N/A, invented numbers or copied codes. Preserve Z-Code and Old-Z-Code on existing entries. Do not edit any registry.
@@ -71,11 +77,11 @@ Fetch the destination schema before writing. After a move, map the full title, s
 - Fetch the saved original, not just the intended update or API acknowledgement. Confirm its original ID/URL and correct database.
 - Check exact Page-Name, Page-Type and subject-name against the approved lane, purpose and deliverable. Do not silently rename anything outside the assignment.
 - Confirm exactly one original Creator and one Primary-Z-Knowledge. Secondary Z-Knowledge is optional, at most two, and must not repeat the primary. Some older schemas call the secondary field Z-Knowledge2.
-- Check Purpose, Business-Area, Knowledge-Use, Source, Status, Confidence and Sensitivity against the actual content and live options. Read the current Business-Area and Knowledge-Use records and definitions, including inclusion, exclusion and combination guidance; use the actual selected relation IDs. Do not substitute a copied values list, fixed row count or unconditional fallback. Use approved defaults only when they exist and still apply.
+- Description, when present, states what the item is and remains optional; Purpose states why it was saved. Body order is current meta, Old Meta when required, Subject, then content. Use one to three useful Business-Area and Knowledge-Use values for each, distinct from primary/secondary filing-key limits. Check Purpose, Business-Area, Knowledge-Use, Source, Status, Confidence and Sensitivity against the actual content and live options. Read the current Business-Area and Knowledge-Use records and definitions, including inclusion, exclusion and combination guidance; use the actual selected relation IDs. Do not substitute a copied values list, fixed row count or unconditional fallback. Use approved defaults only when they exist and still apply.
 - Check Owner and Primary-Agent where present. Owner defaults to Jack Zenert; Primary-Agent defaults to Marsha unless specified otherwise or another agent's primary duties apply. Preserve supported existing assignments. Where only Z-Owner exists, use it. Where both Owner and Z-Owner exist, preserve values and report conflicting assignments rather than silently deleting or synchronizing fields.
 - Check the saved Page Icon as well as database fields. Confirm it is an appropriate Icon-list icon or an allowed uploaded icon, not an Emoji-list choice. Check its color against other pages with the same Name-Key. Reusing the same icon is allowed, not required. If the connector cannot inspect or set the required icon/color, report that check as incomplete with the exact page link; do not silently substitute an emoji or claim it passed. An omitted icon value is not proof that no icon exists.
 - Verify the current editor meta and preserved prior editor line with its replacement note. Meta Status must agree with the page Status.
-- For an authorized outside-agent handoff, record that the Z-Code check remains unfinished and is assigned to Edith; do not treat the permitted blank as a failed publication or claim full allocation completion. For ordinary completed entries, verify current Z-Code in the allocator and the Code -> Topic -> Knowledge-Lane registry chain. Check exact original URL, title, type, Topic-Identifier, Name-Key, family and lane range. Verify one Code Registry row and one topic mirror for the same scoped topic; code uniqueness and registry-row uniqueness are separate checks.
+- For Quick Swipes, verify the capture and applicable non-code fields without requiring allocation; preserve any existing code and report genuine content/media gaps separately. For an authorized outside-agent handoff outside Quick Swipes, record that the Z-Code check remains unfinished and is assigned to Edith; do not treat the permitted blank as a failed publication or claim full allocation completion. For ordinary completed entries, verify current Z-Code in the allocator and the Code -> Topic -> Knowledge-Lane registry chain. Check exact original URL, title, type, Topic-Identifier, Name-Key, family and lane range. Verify one Code Registry row and one topic mirror for the same scoped topic; code uniqueness and registry-row uniqueness are separate checks.
 - When replacing an old code, preserve the original Old-Z-Code field. Do not create redirects, old-code aliases, retired-code rows or another history database. Do not overwrite an earlier Old-Z-Code without instruction.
 - Optional fields may stay blank when unknown or irrelevant, including prices, affiliate details, Website, Source-Link, People and other entity relations. Add useful supported relations after fetching their targets. Do not make up facts to fill every cell.
 - Report a required missing value as `PAGE LINK: FIELD is missing; REASON; WHO can resolve it`. A missing original Creator needs identification, not automatic substitution of the editor. A missing taxonomy option needs authorized taxonomy review.
