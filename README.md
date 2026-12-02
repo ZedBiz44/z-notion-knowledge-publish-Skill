@@ -2,6 +2,13 @@
 
 This repository is the technical source of truth for `z-notion-knowledge-publish`, which creates, moves, or materially updates verified knowledge records in Notion when publication is authorized and the live schema must be checked.
 
+## Maintained Notion SOP
+
+- [Z-Notion-Knowledge-Publish-Skill-SOP](https://app.notion.com/p/3b2a3e33d5818130b35cd2667cdcd3a1)
+
+Notion maintains the operating SOP; this repository maintains the skill files and supporting resources. Read the complete current skill folder, including the references required by the task. GitHub publication does not prove installation or a live runtime test.
+
+
 ## When to Use This Skill
 
 - Publish a verified, governed knowledge record to the correct Notion destination.
