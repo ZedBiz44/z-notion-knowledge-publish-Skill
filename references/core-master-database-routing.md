@@ -26,9 +26,9 @@ Always fetch the live Content-Master-Databases page before writing, because it c
 - Prospect businesses belong in the current Business content database; do not treat an old Prospects label on a template relation as proof of a working content database.
 - Use the actual current database titles and IDs. Do not maintain a parallel list of database names, purposes or taxonomy values in this reference.
 
-## Quick Swipes, Subject Records and Collections
+## Quick-Swipes, Subject Records and Collections
 
-Read [quick-swipes.md](quick-swipes.md). Small saved sources may stay in Quick Swipes without codes indefinitely. A tool homepage or person profile routes to its subject's database; an article or swipe about it can stay a source capture. Three or more distinct entries about a verified subject trigger searching for and reusing or creating a substantive subject record with supported facts. Collections may copy material with links while leaving originals untouched. A relation does not move a source or make it require a code. Apply normal code/handoff requirements to substantive records outside Quick Swipes.
+Read [quick-swipes.md](quick-swipes.md). Small saved sources may stay in Quick-Swipes without codes indefinitely. A tool homepage or person profile routes to its subject's database; an article or swipe about it can stay a source capture. Three or more distinct entries about a verified subject trigger searching for and reusing or creating a substantive subject record with supported facts. Collections may copy material with links while leaving originals untouched. A relation does not move a source or make it require a code. Apply normal code/handoff requirements to substantive records outside Quick-Swipes.
 
 ## Tie Breakers
 
