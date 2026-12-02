@@ -36,11 +36,11 @@ Read `live-source-checks.md` and fetch the live target data source before writin
 
 ## Required Shared Properties
 
-For substantive records outside Quick Swipes, these properties are required whenever they exist on the target Core Content Database. For Quick Swipes, read [quick-swipes.md](quick-swipes.md): retain its existing non-code requirements, but no code, numeric lane/topic allocation or Edith code handoff is required. Description is not added to the required list.
+For substantive records outside Quick-Swipes, these properties are required whenever they exist on the target Core Content Database. For Quick-Swipes, read [quick-swipes.md](quick-swipes.md): retain its existing non-code requirements, but no code, numeric lane/topic allocation or Edith code handoff is required. Description is not added to the required list.
 
 - Page-Name
 - Page-Type
-- Z-Code for substantive records outside Quick Swipes, except for Jack-authorized outside-agent handoffs awaiting Edith. Leave those truly blank and report allocation as outstanding. Quick Swipes may remain uncoded indefinitely; preserve existing codes.
+- Z-Code for substantive records outside Quick-Swipes, except for Jack-authorized outside-agent handoffs awaiting Edith. Leave those truly blank and report allocation as outstanding. Quick-Swipes may remain uncoded indefinitely; preserve existing codes.
 - Primary-Z-Knowledge
 - Creator
 - Business-Area
